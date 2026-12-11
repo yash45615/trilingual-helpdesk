@@ -1,0 +1,100 @@
+{
+  "category": {
+    "overall_accuracy": 0.835,
+    "per_class": {
+      "account": {
+        "precision": 0.975,
+        "recall": 0.975,
+        "f1-score": 0.975,
+        "support": 120.0
+      },
+      "billing": {
+        "precision": 0.6766917293233082,
+        "recall": 0.75,
+        "f1-score": 0.7114624505928854,
+        "support": 120.0
+      },
+      "other": {
+        "precision": 0.8421052631578947,
+        "recall": 0.8,
+        "f1-score": 0.8205128205128205,
+        "support": 120.0
+      },
+      "security_incident": {
+        "precision": 0.7560975609756098,
+        "recall": 0.775,
+        "f1-score": 0.7654320987654321,
+        "support": 120.0
+      },
+      "technical": {
+        "precision": 0.9545454545454546,
+        "recall": 0.875,
+        "f1-score": 0.9130434782608695,
+        "support": 120.0
+      }
+    },
+    "per_language": {
+      "english": {
+        "accuracy": 0.99,
+        "sample_count": 200
+      },
+      "bangla": {
+        "accuracy": 0.75,
+        "sample_count": 200
+      },
+      "hindi": {
+        "accuracy": 0.765,
+        "sample_count": 200
+      }
+    },
+    "sample_count": 600,
+    "evaluation_method": "4-fold stratified group cross-validation",
+    "model_path": "ml\\artifacts\\category_model.joblib"
+  },
+  "urgency": {
+    "overall_accuracy": 0.8466666666666667,
+    "per_class": {
+      "low": {
+        "precision": 0.7805755395683454,
+        "recall": 0.9041666666666667,
+        "f1-score": 0.8378378378378378,
+        "support": 240.0
+      },
+      "medium": {
+        "precision": 0.8974358974358975,
+        "recall": 0.9333333333333333,
+        "f1-score": 0.9150326797385621,
+        "support": 150.0
+      },
+      "high": {
+        "precision": 0.9672131147540983,
+        "recall": 0.6555555555555556,
+        "f1-score": 0.7814569536423841,
+        "support": 90.0
+      },
+      "urgent": {
+        "precision": 0.8761904761904762,
+        "recall": 0.7666666666666667,
+        "f1-score": 0.8177777777777778,
+        "support": 120.0
+      }
+    },
+    "per_language": {
+      "english": {
+        "accuracy": 0.875,
+        "sample_count": 200
+      },
+      "bangla": {
+        "accuracy": 0.855,
+        "sample_count": 200
+      },
+      "hindi": {
+        "accuracy": 0.81,
+        "sample_count": 200
+      }
+    },
+    "sample_count": 600,
+    "evaluation_method": "4-fold stratified group cross-validation",
+    "model_path": "ml\\artifacts\\urgency_model.joblib"
+  }
+}

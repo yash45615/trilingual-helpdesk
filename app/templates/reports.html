@@ -1,0 +1,301 @@
+﻿
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reports | TriLingual Helpdesk</title>
+    <style>
+        * { box-sizing: border-box; }
+
+        body {
+            margin: 0;
+            padding: 30px;
+            background: #f3f6fb;
+            color: #1e293b;
+            font-family: Arial, sans-serif;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin-bottom: 28px;
+        }
+
+        h1 { margin: 0 0 8px; }
+        h2 { font-size: 19px; margin-top: 0; }
+
+        .subtitle { color: #64748b; }
+
+        a {
+            color: #2563eb;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .header-actions {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+            flex-wrap: wrap;
+        }
+
+        .logout-link {
+            color: #dc2626;
+            padding: 9px 16px;
+            border: 1px solid #fecaca;
+            border-radius: 7px;
+            text-decoration: none;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+            gap: 18px;
+            margin-bottom: 22px;
+        }
+
+        .card {
+            background: white;
+            padding: 22px;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px #0f172a0d;
+        }
+
+        .metric {
+            font-size: 30px;
+            font-weight: bold;
+            margin-top: 12px;
+        }
+
+        .muted {
+            color: #64748b;
+            font-size: 14px;
+        }
+
+        .section {
+            margin-bottom: 22px;
+        }
+
+        .bar-row {
+            margin: 18px 0;
+        }
+
+        .bar-label {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 7px;
+            font-size: 14px;
+        }
+
+        .bar-track {
+            height: 11px;
+            background: #e2e8f0;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        .bar {
+            height: 100%;
+            background: #3b82f6;
+            border-radius: 10px;
+        }
+
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+            gap: 14px;
+        }
+
+        .stat {
+            padding: 16px;
+            background: #f8fafc;
+            border-radius: 9px;
+        }
+
+        .stat strong {
+            display: block;
+            font-size: 23px;
+            margin-top: 8px;
+        }
+
+        footer {
+            margin-top: 30px;
+            color: #64748b;
+            font-size: 13px;
+            text-align: center;
+        }
+
+        @media (max-width: 600px) {
+            body { padding: 16px; }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+
+    <header>
+        <div>
+            <h1>Helpdesk Reports</h1>
+            <div class="subtitle">
+                Ticket volume, routing corrections and response performance
+            </div>
+        </div>
+        <div class="header-actions">
+            <a href="/submit">&#8592; Submit a ticket</a>
+            <a href="/logout" class="logout-link">Logout</a>
+        </div>
+    </header>
+
+    <section class="grid">
+        <div class="card">
+            <div class="muted">Total tickets</div>
+            <div class="metric">{{ report.total_tickets }}</div>
+        </div>
+
+        <div class="card">
+            <div class="muted">Tickets responded to</div>
+            <div class="metric">
+                {{ report.first_response.responded_tickets }}
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="muted">Pending first response</div>
+            <div class="metric">
+                {{ report.first_response.pending_response_tickets }}
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="muted">Average first response</div>
+            <div class="metric">
+                {% if report.first_response.average_minutes is not none %}
+                    {{ report.first_response.average_minutes }} min
+                {% else %}
+                    &#8212;
+                {% endif %}
+            </div>
+        </div>
+    </section>
+
+    <section class="grid">
+        <div class="card section">
+            <h2>Tickets by language</h2>
+
+            {% for language, count in report.tickets_by_language.items() %}
+                <div class="bar-row">
+                    <div class="bar-label">
+                        <span>{{ language | title }}</span>
+                        <strong>{{ count }}</strong>
+                    </div>
+                    <div class="bar-track">
+                        <div class="bar"
+                             style="width: {{ count / report.total_tickets * 100 }}%">
+                        </div>
+                    </div>
+                </div>
+            {% else %}
+                <p class="muted">No ticket data available.</p>
+            {% endfor %}
+        </div>
+
+        <div class="card section">
+            <h2>Tickets by category</h2>
+
+            {% for category, count in report.tickets_by_category.items() %}
+                <div class="bar-row">
+                    <div class="bar-label">
+                        <span>{{ category | replace("_", " ") | title }}</span>
+                        <strong>{{ count }}</strong>
+                    </div>
+                    <div class="bar-track">
+                        <div class="bar"
+                             style="width: {{ count / report.total_tickets * 100 }}%">
+                        </div>
+                    </div>
+                </div>
+            {% else %}
+                <p class="muted">No ticket data available.</p>
+            {% endfor %}
+        </div>
+    </section>
+
+    <section class="card section">
+        <h2>Routing review statistics</h2>
+        <p class="muted">
+            These figures describe agent-reviewed tickets. They are not
+            an overall routing accuracy measurement.
+        </p>
+
+        <div class="stats">
+            <div class="stat">
+                <span class="muted">Reviewed tickets</span>
+                <strong>{{ report.routing.reviewed_tickets }}</strong>
+            </div>
+
+            <div class="stat">
+                <span class="muted">Routing corrections</span>
+                <strong>{{ report.routing.corrected_tickets }}</strong>
+            </div>
+
+            <div class="stat">
+                <span class="muted">Unchanged routing</span>
+                <strong>{{ report.routing.unchanged_tickets }}</strong>
+            </div>
+
+            <div class="stat">
+                <span class="muted">Correction rate</span>
+                <strong>
+                    {% if report.routing.correction_rate_percent is not none %}
+                        {{ report.routing.correction_rate_percent }}%
+                    {% else %}
+                        &#8212;
+                    {% endif %}
+                </strong>
+            </div>
+        </div>
+    </section>
+
+    <section class="card section">
+        <h2>First-response performance</h2>
+
+        <div class="stats">
+            <div class="stat">
+                <span class="muted">Average response time</span>
+                <strong>
+                    {% if report.first_response.average_minutes is not none %}
+                        {{ report.first_response.average_minutes }} min
+                    {% else %}
+                        &#8212;
+                    {% endif %}
+                </strong>
+            </div>
+
+            <div class="stat">
+                <span class="muted">Median response time</span>
+                <strong>
+                    {% if report.first_response.median_minutes is not none %}
+                        {{ report.first_response.median_minutes }} min
+                    {% else %}
+                        &#8212;
+                    {% endif %}
+                </strong>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        TriLingual Helpdesk - Hindi - Bangla - English
+    </footer>
+
+</div>
+</body>
+</html>
+

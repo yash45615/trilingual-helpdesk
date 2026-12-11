@@ -1,0 +1,26 @@
+{
+  "dataset": "data\\synthetic_tickets.csv",
+  "sample_count": 400,
+  "evaluation_method": "4-fold stratified group cross-validation",
+  "overall_accuracy": 0.95,
+  "per_language": {
+    "bangla": {
+      "precision": 0.8333333333333334,
+      "recall": 1.0,
+      "f1-score": 0.9090909090909091,
+      "support": 100.0
+    },
+    "english": {
+      "precision": 1.0,
+      "recall": 0.9,
+      "f1-score": 0.9473684210526315,
+      "support": 200.0
+    },
+    "hindi": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 100.0
+    }
+  }
+}

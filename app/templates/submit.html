@@ -1,0 +1,522 @@
+﻿
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TriLingual Helpdesk | Support Center</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --primary: #6655e8;
+            --primary-dark: #5141cf;
+            --navy: #171b3b;
+            --text: #252944;
+            --muted: #747b96;
+            --border: #e5e7f0;
+            --background: #f5f6fc;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: var(--background);
+            color: var(--text);
+            min-height: 100vh;
+        }
+
+        .page {
+            max-width: 1100px;
+            margin: auto;
+            padding: 35px 22px;
+        }
+
+        .hero {
+            background: linear-gradient(125deg, #171b3b, #343078 60%, #6655e8);
+            border-radius: 24px;
+            padding: 38px 42px;
+            color: white;
+            position: relative;
+            overflow: hidden;
+            margin-bottom: 30px;
+        }
+
+        .hero::after {
+            content: "";
+            position: absolute;
+            width: 260px;
+            height: 260px;
+            border: 45px solid rgba(255,255,255,0.07);
+            border-radius: 50%;
+            right: -65px;
+            top: -100px;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 32px;
+        }
+
+        .brand-icon {
+            width: 44px;
+            height: 44px;
+            border-radius: 13px;
+            background: rgba(255,255,255,0.17);
+            display: grid;
+            place-items: center;
+            font-size: 23px;
+        }
+
+        .brand-name {
+            font-weight: 800;
+            font-size: 19px;
+        }
+
+        .hero h1 {
+            font-size: clamp(27px, 5vw, 40px);
+            font-weight: 800;
+            margin-bottom: 12px;
+            letter-spacing: -1.2px;
+        }
+
+        .hero p {
+            color: #d8d9f7;
+            line-height: 1.7;
+            max-width: 570px;
+            font-size: 14px;
+        }
+
+        .language-tags {
+            display: flex;
+            gap: 9px;
+            flex-wrap: wrap;
+            margin-top: 23px;
+        }
+
+        .language-tags span {
+            background: rgba(255,255,255,0.13);
+            border: 1px solid rgba(255,255,255,0.16);
+            padding: 8px 13px;
+            border-radius: 30px;
+            font-size: 12px;
+            font-weight: 600;
+        }
+
+        .main-layout {
+            display: grid;
+            grid-template-columns: 1fr 290px;
+            gap: 23px;
+            align-items: start;
+        }
+
+        .form-card, .side-card {
+            background: white;
+            border: 1px solid var(--border);
+            border-radius: 20px;
+            box-shadow: 0 10px 35px rgba(32, 35, 80, 0.045);
+        }
+
+        .form-card {
+            padding: 32px;
+        }
+
+        .form-heading {
+            margin-bottom: 27px;
+        }
+
+        .form-heading h2 {
+            font-size: 22px;
+            font-weight: 800;
+            margin-bottom: 8px;
+        }
+
+        .form-heading p {
+            font-size: 13px;
+            color: var(--muted);
+            line-height: 1.6;
+        }
+
+        .section-label {
+            font-size: 11px;
+            font-weight: 800;
+            color: var(--primary);
+            text-transform: uppercase;
+            letter-spacing: 1.2px;
+            margin: 25px 0 16px;
+        }
+
+        .field {
+            margin-bottom: 19px;
+        }
+
+        .field label {
+            display: block;
+            font-size: 13px;
+            font-weight: 600;
+            margin-bottom: 9px;
+        }
+
+        .required {
+            color: #e45c75;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 13px 14px;
+            border: 1px solid var(--border);
+            border-radius: 11px;
+            background: #fafaff;
+            color: var(--text);
+            font-family: inherit;
+            font-size: 13px;
+            outline: none;
+            transition: 0.2s;
+        }
+
+        input:focus, textarea:focus {
+            border-color: var(--primary);
+            background: white;
+            box-shadow: 0 0 0 3px rgba(102,85,232,0.10);
+        }
+
+        textarea {
+            min-height: 135px;
+            resize: vertical;
+            line-height: 1.6;
+        }
+
+        input::placeholder, textarea::placeholder {
+            color: #a5a9bb;
+        }
+
+        .submit-btn {
+            width: 100%;
+            border: none;
+            border-radius: 12px;
+            padding: 15px;
+            color: white;
+            background: linear-gradient(110deg, #6655e8, #8370f4);
+            font-family: inherit;
+            font-size: 14px;
+            font-weight: 700;
+            cursor: pointer;
+            margin-top: 7px;
+            box-shadow: 0 7px 18px rgba(102,85,232,0.22);
+            transition: 0.2s;
+        }
+
+        .submit-btn:hover {
+            background: linear-gradient(110deg, #5141cf, #6d5ae0);
+            transform: translateY(-2px);
+            box-shadow: 0 10px 22px rgba(102,85,232,0.28);
+        }
+
+        .side-card {
+            padding: 24px;
+        }
+
+        .side-card h3 {
+            font-size: 15px;
+            margin-bottom: 18px;
+        }
+
+        .feature {
+            display: flex;
+            gap: 12px;
+            margin-bottom: 20px;
+        }
+
+        .feature-icon {
+            min-width: 38px;
+            height: 38px;
+            display: grid;
+            place-items: center;
+            border-radius: 11px;
+            font-size: 17px;
+        }
+
+        .purple { background: #f0edff; }
+        .blue { background: #e9f3ff; }
+        .green { background: #e8f8f0; }
+        .orange { background: #fff2e5; }
+
+        .feature h4 {
+            font-size: 12px;
+            margin: 2px 0 5px;
+        }
+
+        .feature p {
+            font-size: 11px;
+            color: var(--muted);
+            line-height: 1.5;
+        }
+
+        .notice {
+            background: #f3f1ff;
+            border: 1px solid #e8e3ff;
+            border-radius: 12px;
+            padding: 17px;
+            margin-top: 12px;
+            margin-bottom: 22px;
+            font-size: 12px;
+            color: #5c50a5;
+            line-height: 1.8;
+        }
+
+        .notice strong {
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        .error {
+            background: #fff0f1;
+            color: #b4233a;
+            border: 1px solid #ffd5db;
+            padding: 14px;
+            border-radius: 11px;
+            font-size: 13px;
+            margin-bottom: 20px;
+        }
+
+        .success {
+            background: #edfaf3;
+            border: 1px solid #bcebd0;
+            border-radius: 14px;
+            padding: 19px;
+            margin-bottom: 22px;
+            color: #176c43;
+        }
+
+        .success h3 {
+            margin-bottom: 8px;
+        }
+
+        .success p {
+            font-size: 13px;
+            line-height: 1.8;
+        }
+
+        footer {
+            text-align: center;
+            color: #9297aa;
+            font-size: 11px;
+            padding: 28px 10px 5px;
+        }
+
+        @media (max-width: 760px) {
+            .main-layout {
+                grid-template-columns: 1fr;
+            }
+
+            .hero {
+                padding: 28px 23px;
+            }
+
+            .form-card {
+                padding: 23px 18px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <main class="page">
+
+        <header class="hero">
+            <div class="brand">
+                <div class="brand-icon">&#10022;</div>
+                <div class="brand-name">TriLingual Helpdesk</div>
+            </div>
+
+            <h1>We're here to help.</h1>
+            <p>
+                Tell us what you need help with. Our multilingual support
+                system helps direct your request to the right team.
+            </p>
+
+            <div class="language-tags">
+                <span>&#2361;&#2367;&#2344;&#2381;&#2342;&#2368; Support</span>
+                <span>&#2476;&#2494;&#2434;&#2482;&#2494; Support</span>
+                <span>English Support</span>
+            </div>
+        </header>
+
+        <div class="main-layout">
+
+            <section class="form-card">
+                <div class="form-heading">
+                    <h2>Submit a support ticket</h2>
+                    <p>
+                        Describe your issue in Hindi, Bangla or English.
+                        Fields marked with * are required.
+                    </p>
+                </div>
+
+                {% if error %}
+                <div class="error">
+                    <strong>Unable to submit your ticket</strong>
+                    <p>{{ error }}</p>
+                </div>
+                {% endif %}
+
+                {% if result %}
+                <div class="success">
+                    <h3>&#10003; Ticket submitted successfully!</h3>
+                    <p>
+                        Your ticket number:
+                        <strong>{{ result.ticket_number }}</strong>
+                    </p>
+                    <p>
+                        Assigned team:
+                        <strong>{{ result.queue }}</strong>
+                    </p>
+                    <p>
+                        Detected language:
+                        <strong>{{ result.language }}</strong>
+                    </p>
+                    <p>
+                        Issue category:
+                        <strong>{{ result.category }}</strong>
+                    </p>
+                    <p>
+                        Urgency:
+                        <strong>{{ result.urgency }}</strong>
+                    </p>
+                    <p>
+                        Status:
+                        <strong>{{ result.status }}</strong>
+                    </p>
+                    {% if result.needs_review %}
+                    <p>
+                        Your ticket may need additional review by our support team.
+                    </p>
+                    {% endif %}
+                    <p>Please keep your ticket number for future reference.</p>
+                </div>
+                {% endif %}
+
+                <form action="/submit" method="POST">
+
+                    <div class="section-label">01 - Your issue</div>
+
+                    <div class="field">
+                        <label for="subject">
+                            Subject <span class="required">*</span>
+                        </label>
+                        <input
+                            type="text"
+                            id="subject"
+                            name="subject"
+                            placeholder="Briefly describe your issue"
+                            minlength="3"
+                            maxlength="250"
+                            required
+                        >
+                    </div>
+
+                    <div class="field">
+                        <label for="message">
+                            Message <span class="required">*</span>
+                        </label>
+                        <textarea
+                            id="message"
+                            name="message"
+                            placeholder="Explain your issue in detail..."
+                            minlength="5"
+                            maxlength="10000"
+                            required
+                        ></textarea>
+                    </div>
+
+                    <div class="section-label">02 - Automatic classification</div>
+
+                    <div class="notice">
+                        <strong>No manual classification needed.</strong>
+                        TriLingual automatically detects whether your message
+                        is in Hindi, Bangla or English, including romanised
+                        text. It identifies the issue category and urgency
+                        and directs your ticket to the appropriate support team.
+                    </div>
+
+                    <button class="submit-btn" type="submit">
+                        Submit Support Ticket &nbsp; &#8594;
+                    </button>
+
+                </form>
+            </section>
+
+            <aside>
+                <div class="side-card">
+                    <h3>Why use TriLingual?</h3>
+
+                    <div class="feature">
+                        <div class="feature-icon purple">&#127760;</div>
+                        <div>
+                            <h4>Multilingual Support</h4>
+                            <p>
+                                Submit requests in Hindi, Bangla or English,
+                                including romanised text.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="feature">
+                        <div class="feature-icon blue">&#9889;</div>
+                        <div>
+                            <h4>Automatic Routing</h4>
+                            <p>
+                                Your request is classified and directed
+                                to the relevant support queue.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="feature">
+                        <div class="feature-icon green">&#128737;&#65039;</div>
+                        <div>
+                            <h4>Security Prioritisation</h4>
+                            <p>
+                                Detected security incidents receive
+                                urgent priority.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="feature">
+                        <div class="feature-icon orange">&#128203;</div>
+                        <div>
+                            <h4>Ticket Tracking</h4>
+                            <p>
+                                Receive a unique ticket number after
+                                successful submission.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="notice">
+                        Our system may flag uncertain classifications
+                        for additional support-team review.
+                    </div>
+                </div>
+            </aside>
+
+        </div>
+
+        <footer>
+            TriLingual Helpdesk - Multilingual Customer Support
+        </footer>
+
+    </main>
+</body>
+</html>

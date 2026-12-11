@@ -1,0 +1,15 @@
+
+fastapi
+uvicorn[standard]
+sqlalchemy
+pydantic-settings
+python-multipart
+jinja2
+httpx
+itsdangerous
+pwdlib[argon2]
+python-dotenv
+pytest
+pytest-cov
+ruff
+scikit-learn

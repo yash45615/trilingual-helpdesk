@@ -1,0 +1,601 @@
+﻿ticket_id,language,script,is_romanized,subject,message,category,urgency
+TLG-0537,english,latin,False,File upload failure,The document upload service returns an error and uploaded files never reach the server. Please let me know what I should do next.,technical,medium
+TLG-0600,english,latin,False,Support contact details,Please tell me how to contact the support team. Could you help me as soon as possible?,other,low
+TLG-0429,english,latin,False,Close my account,I want to permanently close my account and need information about the account closure process. Please investigate this issue.,account,low
+TLG-0425,english,latin,False,Need product information,I would like to know more about your services and features. Please investigate this issue.,other,low
+TLG-0304,bangla,latin,True,Password reset korte chai,Ami password bhule gechi ebong account credentials reset korar process jante chai.,account,low
+TLG-0466,english,latin,False,Payment deducted,The bank deducted my payment but the invoice still shows unpaid. Could you help me as soon as possible?,billing,medium
+TLG-0131,hindi,latin,True,Refund nahi mila,Refund ka promise kiya tha lekin paise abhi tak wapas nahi aaye. Kripya meri problem check karein.,billing,medium
+TLG-0213,bangla,bengali,False,অজানা লগইন,আমার অ্যাকাউন্টে অজানা স্থান থেকে লগইন হয়েছে।,security_incident,urgent
+TLG-0477,english,latin,False,File upload failure,The document upload service returns an error and uploaded files never reach the server. Could you help me as soon as possible?,technical,medium
+TLG-0315,bangla,latin,True,Suggestion,Apnader service improve korar jonno ekta suggestion dite chai.,other,low
+TLG-0093,hindi,devanagari,False,अनजान लॉगिन,मेरे खाते में अनजान जगह से लॉगिन हुआ है। मैंने दोबारा कोशिश की लेकिन समस्या बनी हुई है।,security_incident,urgent
+TLG-0266,bangla,bengali,False,পেমেন্ট কাটা হয়েছে,ব্যাংক থেকে টাকা কাটা হয়েছে কিন্তু বিল এখনও বকেয়া দেখাচ্ছে। যত তাড়াতাড়ি সম্ভব সাহায্য করুন।,billing,medium
+TLG-0546,english,latin,False,Payment deducted,The bank deducted my payment but the invoice still shows unpaid. Please investigate this issue.,billing,medium
+TLG-0481,english,latin,False,Incorrect invoice,My account received an incorrect invoice this month. Please investigate. I tried again but the issue is still happening.,billing,low
+TLG-0236,bangla,bengali,False,অতিরিক্ত চার্জ,আমার বিলে না জানিয়ে অতিরিক্ত চার্জ যোগ করা হয়েছে। দয়া করে আমার সমস্যাটি পরীক্ষা করুন।,billing,high
+TLG-0189,hindi,latin,True,Account band karna hai,Main apna account permanently close karna chahta hoon aur iska process janna chahta hoon. Maine dobara try kiya lekin problem abhi bhi hai.,account,low
+TLG-0440,english,latin,False,Support contact details,Please tell me how to contact the support team. Please investigate this issue.,other,low
+TLG-0397,bangla,latin,True,File upload fail,Document upload korle server error asche ebong file server porjonto pouchacche na. Abar try korechi kintu problem ekhono ache.,technical,medium
+TLG-0541,english,latin,False,Incorrect invoice,My account received an incorrect invoice this month. Please investigate. Please investigate this issue.,billing,low
+TLG-0347,bangla,latin,True,Login server error,Thik password dewar poreo authentication server error dekhacche. Ami ei problem er solution chai.,technical,medium
+TLG-0596,english,latin,False,Unexpected charge,An additional charge appeared on my invoice without explanation. Could you help me as soon as possible?,billing,high
+TLG-0426,english,latin,False,Payment deducted,The bank deducted my payment but the invoice still shows unpaid. Please investigate this issue.,billing,medium
+TLG-0326,bangla,latin,True,Payment kete geche,Bank theke taka keteche kintu bill ekhono due dekhacche. Doya kore amar problem ta check korun.,billing,medium
+TLG-0482,english,latin,False,Application keeps crashing,The application crashes every time I launch it and the service becomes unavailable. I tried again but the issue is still happening.,technical,high
+TLG-0279,bangla,bengali,False,প্রোফাইলের তথ্য পরিবর্তন,আমার অ্যাকাউন্ট প্রোফাইলে সংরক্ষিত নাম এবং যোগাযোগের তথ্য পরিবর্তন করতে চাই। যত তাড়াতাড়ি সম্ভব সাহায্য করুন।,account,low
+TLG-0420,english,latin,False,Support contact details,Please tell me how to contact the support team.,other,low
+TLG-0582,english,latin,False,Application keeps crashing,The application crashes every time I launch it and the service becomes unavailable. Could you help me as soon as possible?,technical,high
+TLG-0340,bangla,latin,True,Contact details,Support team er sathe contact korar upay bolun. Doya kore amar problem ta check korun.,other,low
+TLG-0231,bangla,bengali,False,রিফান্ড পাইনি,রিফান্ড দেওয়ার কথা ছিল কিন্তু এখনও টাকা ফেরত পাইনি। দয়া করে আমার সমস্যাটি পরীক্ষা করুন।,billing,medium
+TLG-0060,hindi,devanagari,False,संपर्क जानकारी,मुझे सहायता टीम से संपर्क करने का तरीका बताएं। मुझे इस समस्या का समाधान चाहिए।,other,low
+TLG-0317,bangla,latin,True,File upload fail,Document upload korle server error asche ebong file server porjonto pouchacche na.,technical,medium
+TLG-0242,bangla,bengali,False,অ্যাপ বারবার বন্ধ হয়ে যাচ্ছে,অ্যাপ খুললেই ক্র্যাশ করছে এবং পরিষেবা ব্যবহার করা যাচ্ছে না। আমি এই সমস্যার সমাধান চাই।,technical,high
+TLG-0305,bangla,latin,True,Information chai,Apnader service ebong features somporke jante chai.,other,low
+TLG-0254,bangla,bengali,False,নিবন্ধিত মোবাইল নম্বর পরিবর্তন,আমার অ্যাকাউন্টে যুক্ত পুরোনো মোবাইল নম্বরের পরিবর্তে নতুন নম্বর যোগ করতে চাই। আমি এই সমস্যার সমাধান চাই।,account,low
+TLG-0013,hindi,devanagari,False,अनजान लॉगिन,मेरे खाते में अनजान जगह से लॉगिन हुआ है।,security_incident,urgent
+TLG-0372,bangla,latin,True,Website performance problem,Website er page khulte koyek minute lagche ebong dashboard requests timeout hocche. Please taratari help korun.,technical,high
+TLG-0346,bangla,latin,True,Payment kete geche,Bank theke taka keteche kintu bill ekhono due dekhacche. Ami ei problem er solution chai.,billing,medium
+TLG-0488,english,latin,False,Ransomware attack,My computer files have been locked by ransomware. I tried again but the issue is still happening.,security_incident,urgent
+TLG-0445,english,latin,False,Need product information,I would like to know more about your services and features. I need a solution to this problem.,other,low
+TLG-0022,hindi,devanagari,False,ऐप बार बार बंद हो रहा है,ऐप खोलते ही क्रैश हो जाता है और सेवा उपलब्ध नहीं रहती। कृपया मेरी समस्या की जांच करें।,technical,high
+TLG-0139,hindi,latin,True,Profile details change karni hain,Mujhe apne account profile me saved name aur contact information change karni hai. Kripya meri problem check karein.,account,low
+TLG-0436,english,latin,False,Unexpected charge,An additional charge appeared on my invoice without explanation. Please investigate this issue.,billing,high
+TLG-0089,hindi,devanagari,False,अकाउंट बंद करना है,मैं अपना अकाउंट स्थायी रूप से बंद करना चाहता हूं और इसकी प्रक्रिया जानना चाहता हूं। मैंने दोबारा कोशिश की लेकिन समस्या बनी हुई है।,account,low
+TLG-0424,english,latin,False,Forgot password,I forgot my password and need instructions to reset my account credentials. Please investigate this issue.,account,low
+TLG-0252,bangla,bengali,False,ওয়েবসাইটের গতি সমস্যা,ওয়েবসাইটের পেজ খুলতে কয়েক মিনিট লাগছে এবং dashboard requests timeout হচ্ছে। আমি এই সমস্যার সমাধান চাই।,technical,high
+TLG-0146,hindi,latin,True,Payment kat gaya,Bank se paise kat gaye lekin bill abhi bhi unpaid dikh raha hai. Mujhe is issue ka solution chahiye.,billing,medium
+TLG-0133,hindi,latin,True,Unknown login,Mere account me unknown location se login hua hai. Kripya meri problem check karein.,security_incident,urgent
+TLG-0330,bangla,latin,True,Complaint,Amar ager complaint er ekhono kono reply paini. Doya kore amar problem ta check korun.,other,medium
+TLG-0316,bangla,latin,True,Extra charge,Amar bill e na janiye extra charge add kora hoyeche.,billing,high
+TLG-0308,bangla,latin,True,Ransomware attack,Amar computer er file ransomware diye lock hoye geche.,security_incident,urgent
+TLG-0437,english,latin,False,File upload failure,The document upload service returns an error and uploaded files never reach the server. Please investigate this issue.,technical,medium
+TLG-0241,bangla,bengali,False,ভুল বিল এসেছে,এই মাসে আমার অ্যাকাউন্টে ভুল বিল এসেছে। দয়া করে পরীক্ষা করুন। আমি এই সমস্যার সমাধান চাই।,billing,low
+TLG-0418,english,latin,False,Suspected data theft,I suspect someone has stolen my personal data.,security_incident,urgent
+TLG-0298,bangla,bengali,False,তথ্য চুরি,আমার ব্যক্তিগত তথ্য কেউ চুরি করেছে বলে সন্দেহ হচ্ছে। আবার চেষ্টা করেছি কিন্তু সমস্যা এখনও রয়েছে।,security_incident,urgent
+TLG-0183,hindi,latin,True,Mera account hack ho gaya,Kisi unknown person ne mere account me access le liya hai. Maine dobara try kiya lekin problem abhi bhi hai.,security_incident,urgent
+TLG-0219,bangla,bengali,False,প্রোফাইলের তথ্য পরিবর্তন,আমার অ্যাকাউন্ট প্রোফাইলে সংরক্ষিত নাম এবং যোগাযোগের তথ্য পরিবর্তন করতে চাই।,account,low
+TLG-0413,english,latin,False,Unknown login detected,I noticed a login to my account from an unknown location.,security_incident,urgent
+TLG-0294,bangla,bengali,False,নিবন্ধিত মোবাইল নম্বর পরিবর্তন,আমার অ্যাকাউন্টে যুক্ত পুরোনো মোবাইল নম্বরের পরিবর্তে নতুন নম্বর যোগ করতে চাই। আবার চেষ্টা করেছি কিন্তু সমস্যা এখনও রয়েছে।,account,low
+TLG-0084,hindi,devanagari,False,पासवर्ड रीसेट करना है,मैं अपना पासवर्ड भूल गया हूं और अकाउंट credentials reset करने का तरीका जानना चाहता हूं। मैंने दोबारा कोशिश की लेकिन समस्या बनी हुई है।,account,low
+TLG-0384,bangla,latin,True,Password reset korte chai,Ami password bhule gechi ebong account credentials reset korar process jante chai. Abar try korechi kintu problem ekhono ache.,account,low
+TLG-0320,bangla,latin,True,Contact details,Support team er sathe contact korar upay bolun.,other,low
+TLG-0555,english,latin,False,Service suggestion,I would like to suggest an improvement to your service. Please investigate this issue.,other,low
+TLG-0119,hindi,latin,True,Profile details change karni hain,Mujhe apne account profile me saved name aur contact information change karni hai.,account,low
+TLG-0395,bangla,latin,True,Suggestion,Apnader service improve korar jonno ekta suggestion dite chai. Abar try korechi kintu problem ekhono ache.,other,low
+TLG-0505,english,latin,False,Need product information,I would like to know more about your services and features. This problem is preventing me from working.,other,low
+TLG-0187,hindi,latin,True,Login server error,Sahi password dalne ke baad bhi authentication server error de raha hai. Maine dobara try kiya lekin problem abhi bhi hai.,technical,medium
+TLG-0076,hindi,devanagari,False,Extra charge,मेरे बिल में बिना जानकारी के अतिरिक्त शुल्क जोड़ा गया है। कृपया जल्द से जल्द मदद करें।,billing,high
+TLG-0379,bangla,latin,True,Profile information change,Amar account profile e saved name ebong contact information change korte chai. Please taratari help korun.,account,low
+TLG-0117,hindi,latin,True,File upload fail ho raha hai,Document upload karne par server error aata hai aur file server tak nahi pahunchti.,technical,medium
+TLG-0515,english,latin,False,Service suggestion,I would like to suggest an improvement to your service. This problem is preventing me from working.,other,low
+TLG-0580,english,latin,False,Support contact details,Please tell me how to contact the support team. I need a solution to this problem.,other,low
+TLG-0565,english,latin,False,Need product information,I would like to know more about your services and features. I need a solution to this problem.,other,low
+TLG-0564,english,latin,False,Forgot password,I forgot my password and need instructions to reset my account credentials. I need a solution to this problem.,account,low
+TLG-0553,english,latin,False,Unknown login detected,I noticed a login to my account from an unknown location. Please investigate this issue.,security_incident,urgent
+TLG-0336,bangla,latin,True,Extra charge,Amar bill e na janiye extra charge add kora hoyeche. Doya kore amar problem ta check korun.,billing,high
+TLG-0463,english,latin,False,My account was hacked,An unknown person has gained access to my account. Could you help me as soon as possible?,security_incident,urgent
+TLG-0434,english,latin,False,Change registered phone number,I need to replace the old phone number registered in my account with a new number. Please investigate this issue.,account,low
+TLG-0208,bangla,bengali,False,র‍্যানসমওয়্যার আক্রমণ,আমার কম্পিউটারের ফাইল র‍্যানসমওয়্যারে লক হয়ে গেছে।,security_incident,urgent
+TLG-0255,bangla,bengali,False,পরামর্শ,আপনাদের পরিষেবা উন্নত করার জন্য একটি পরামর্শ দিতে চাই। আমি এই সমস্যার সমাধান চাই।,other,low
+TLG-0202,bangla,bengali,False,অ্যাপ বারবার বন্ধ হয়ে যাচ্ছে,অ্যাপ খুললেই ক্র্যাশ করছে এবং পরিষেবা ব্যবহার করা যাচ্ছে না।,technical,high
+TLG-0180,hindi,latin,True,Contact details,Mujhe support team se contact karne ka tarika bataiye. Please jaldi help karein.,other,low
+TLG-0016,hindi,devanagari,False,Extra charge,मेरे बिल में बिना जानकारी के अतिरिक्त शुल्क जोड़ा गया है।,billing,high
+TLG-0107,hindi,latin,True,Login server error,Sahi password dalne ke baad bhi authentication server error de raha hai.,technical,medium
+TLG-0549,english,latin,False,Close my account,I want to permanently close my account and need information about the account closure process. Please investigate this issue.,account,low
+TLG-0557,english,latin,False,File upload failure,The document upload service returns an error and uploaded files never reach the server. Please investigate this issue.,technical,medium
+TLG-0097,hindi,devanagari,False,फाइल अपलोड विफल,डॉक्यूमेंट अपलोड करने पर server error आता है और फाइल server तक नहीं पहुंचती। मैंने दोबारा कोशिश की लेकिन समस्या बनी हुई है।,technical,medium
+TLG-0009,hindi,devanagari,False,अकाउंट बंद करना है,मैं अपना अकाउंट स्थायी रूप से बंद करना चाहता हूं और इसकी प्रक्रिया जानना चाहता हूं।,account,low
+TLG-0280,bangla,bengali,False,যোগাযোগের তথ্য,সাপোর্ট টিমের সঙ্গে যোগাযোগ করার উপায় বলুন। যত তাড়াতাড়ি সম্ভব সাহায্য করুন।,other,low
+TLG-0495,english,latin,False,Service suggestion,I would like to suggest an improvement to your service. I tried again but the issue is still happening.,other,low
+TLG-0496,english,latin,False,Unexpected charge,An additional charge appeared on my invoice without explanation. I tried again but the issue is still happening.,billing,high
+TLG-0295,bangla,bengali,False,পরামর্শ,আপনাদের পরিষেবা উন্নত করার জন্য একটি পরামর্শ দিতে চাই। আবার চেষ্টা করেছি কিন্তু সমস্যা এখনও রয়েছে।,other,low
+TLG-0313,bangla,latin,True,Unknown login,Amar account e unknown location theke login hoyeche.,security_incident,urgent
+TLG-0421,english,latin,False,Incorrect invoice,My account received an incorrect invoice this month. Please investigate. Please investigate this issue.,billing,low
+TLG-0067,hindi,devanagari,False,लॉगिन सर्वर में त्रुटि,सही पासवर्ड डालने पर भी authentication server error दे रहा है। कृपया जल्द से जल्द मदद करें।,technical,medium
+TLG-0480,english,latin,False,Support contact details,Please tell me how to contact the support team. Could you help me as soon as possible?,other,low
+TLG-0461,english,latin,False,Incorrect invoice,My account received an incorrect invoice this month. Please investigate. Could you help me as soon as possible?,billing,low
+TLG-0199,hindi,latin,True,Profile details change karni hain,Mujhe apne account profile me saved name aur contact information change karni hai. Maine dobara try kiya lekin problem abhi bhi hai.,account,low
+TLG-0532,english,latin,False,Website performance issue,The website takes several minutes to load pages and dashboard requests frequently time out. Please let me know what I should do next.,technical,high
+TLG-0172,hindi,latin,True,Website performance issue,Website ke pages khulne me kai minute lagte hain aur dashboard requests timeout ho rahi hain. Please jaldi help karein.,technical,high
+TLG-0493,english,latin,False,Unknown login detected,I noticed a login to my account from an unknown location. I tried again but the issue is still happening.,security_incident,urgent
+TLG-0536,english,latin,False,Unexpected charge,An additional charge appeared on my invoice without explanation. Please let me know what I should do next.,billing,high
+TLG-0453,english,latin,False,Unknown login detected,I noticed a login to my account from an unknown location. I need a solution to this problem.,security_incident,urgent
+TLG-0120,hindi,latin,True,Contact details,Mujhe support team se contact karne ka tarika bataiye.,other,low
+TLG-0410,english,latin,False,Unresolved complaint,I have not received a response to my previous complaint.,other,medium
+TLG-0377,bangla,latin,True,File upload fail,Document upload korle server error asche ebong file server porjonto pouchacche na. Please taratari help korun.,technical,medium
+TLG-0173,hindi,latin,True,Unknown login,Mere account me unknown location se login hua hai. Please jaldi help karein.,security_incident,urgent
+TLG-0148,hindi,latin,True,Ransomware attack,Mere computer ki files ransomware se lock ho gayi hain. Mujhe is issue ka solution chahiye.,security_incident,urgent
+TLG-0101,hindi,latin,True,Galat bill bana hai,Mere account me is mahine galat amount ka bill aaya hai.,billing,low
+TLG-0169,hindi,latin,True,Account band karna hai,Main apna account permanently close karna chahta hoon aur iska process janna chahta hoon. Please jaldi help karein.,account,low
+TLG-0561,english,latin,False,Incorrect invoice,My account received an incorrect invoice this month. Please investigate. I need a solution to this problem.,billing,low
+TLG-0341,bangla,latin,True,Bhool bill esheche,Ei mashe amar account e bhool bill esheche. Doya kore check korun. Ami ei problem er solution chai.,billing,low
+TLG-0587,english,latin,False,Login service error,The authentication service returns a server error even when I enter the correct credentials. Could you help me as soon as possible?,technical,medium
+TLG-0201,bangla,bengali,False,ভুল বিল এসেছে,এই মাসে আমার অ্যাকাউন্টে ভুল বিল এসেছে। দয়া করে পরীক্ষা করুন।,billing,low
+TLG-0452,english,latin,False,Website performance issue,The website takes several minutes to load pages and dashboard requests frequently time out. I need a solution to this problem.,technical,high
+TLG-0141,hindi,latin,True,Galat bill bana hai,Mere account me is mahine galat amount ka bill aaya hai. Mujhe is issue ka solution chahiye.,billing,low
+TLG-0075,hindi,devanagari,False,सुझाव,आपकी सेवा को बेहतर बनाने के लिए एक सुझाव देना चाहता हूं। कृपया जल्द से जल्द मदद करें।,other,low
+TLG-0023,hindi,devanagari,False,मेरा अकाउंट हैक हो गया,किसी अनजान व्यक्ति ने मेरे अकाउंट में प्रवेश किया है। कृपया मेरी समस्या की जांच करें।,security_incident,urgent
+TLG-0193,hindi,latin,True,Unknown login,Mere account me unknown location se login hua hai. Maine dobara try kiya lekin problem abhi bhi hai.,security_incident,urgent
+TLG-0325,bangla,latin,True,Information chai,Apnader service ebong features somporke jante chai. Doya kore amar problem ta check korun.,other,low
+TLG-0015,hindi,devanagari,False,सुझाव,आपकी सेवा को बेहतर बनाने के लिए एक सुझाव देना चाहता हूं।,other,low
+TLG-0417,english,latin,False,File upload failure,The document upload service returns an error and uploaded files never reach the server.,technical,medium
+TLG-0259,bangla,bengali,False,প্রোফাইলের তথ্য পরিবর্তন,আমার অ্যাকাউন্ট প্রোফাইলে সংরক্ষিত নাম এবং যোগাযোগের তথ্য পরিবর্তন করতে চাই। আমি এই সমস্যার সমাধান চাই।,account,low
+TLG-0043,hindi,devanagari,False,मेरा अकाउंट हैक हो गया,किसी अनजान व्यक्ति ने मेरे अकाउंट में प्रवेश किया है। मुझे इस समस्या का समाधान चाहिए।,security_incident,urgent
+TLG-0149,hindi,latin,True,Account band karna hai,Main apna account permanently close karna chahta hoon aur iska process janna chahta hoon. Mujhe is issue ka solution chahiye.,account,low
+TLG-0108,hindi,latin,True,Ransomware attack,Mere computer ki files ransomware se lock ho gayi hain.,security_incident,urgent
+TLG-0263,bangla,bengali,False,আমার অ্যাকাউন্ট হ্যাক হয়েছে,একজন অজানা ব্যক্তি আমার অ্যাকাউন্টে প্রবেশ করেছে। যত তাড়াতাড়ি সম্ভব সাহায্য করুন।,security_incident,urgent
+TLG-0087,hindi,devanagari,False,लॉगिन सर्वर में त्रुटि,सही पासवर्ड डालने पर भी authentication server error दे रहा है। मैंने दोबारा कोशिश की लेकिन समस्या बनी हुई है।,technical,medium
+TLG-0270,bangla,bengali,False,অভিযোগ,আমার আগের অভিযোগের এখনও কোনো উত্তর পাইনি। যত তাড়াতাড়ি সম্ভব সাহায্য করুন।,other,medium
+TLG-0179,hindi,latin,True,Profile details change karni hain,Mujhe apne account profile me saved name aur contact information change karni hai. Please jaldi help karein.,account,low
+TLG-0132,hindi,latin,True,Website performance issue,Website ke pages khulne me kai minute lagte hain aur dashboard requests timeout ho rahi hain. Kripya meri problem check karein.,technical,high
+TLG-0563,english,latin,False,My account was hacked,An unknown person has gained access to my account. I need a solution to this problem.,security_incident,urgent
+TLG-0464,english,latin,False,Forgot password,I forgot my password and need instructions to reset my account credentials. Could you help me as soon as possible?,account,low
+TLG-0444,english,latin,False,Forgot password,I forgot my password and need instructions to reset my account credentials. I need a solution to this problem.,account,low
+TLG-0396,bangla,latin,True,Extra charge,Amar bill e na janiye extra charge add kora hoyeche. Abar try korechi kintu problem ekhono ache.,billing,high
+TLG-0473,english,latin,False,Unknown login detected,I noticed a login to my account from an unknown location. Could you help me as soon as possible?,security_incident,urgent
+TLG-0447,english,latin,False,Login service error,The authentication service returns a server error even when I enter the correct credentials. I need a solution to this problem.,technical,medium
+TLG-0427,english,latin,False,Login service error,The authentication service returns a server error even when I enter the correct credentials. Please investigate this issue.,technical,medium
+TLG-0560,english,latin,False,Support contact details,Please tell me how to contact the support team. Please investigate this issue.,other,low
+TLG-0503,english,latin,False,My account was hacked,An unknown person has gained access to my account. This problem is preventing me from working.,security_incident,urgent
+TLG-0287,bangla,bengali,False,লগইন সার্ভারে ত্রুটি,সঠিক পাসওয়ার্ড দেওয়ার পরেও authentication server error দেখাচ্ছে। আবার চেষ্টা করেছি কিন্তু সমস্যা এখনও রয়েছে।,technical,medium
+TLG-0456,english,latin,False,Unexpected charge,An additional charge appeared on my invoice without explanation. I need a solution to this problem.,billing,high
+TLG-0052,hindi,devanagari,False,वेबसाइट की गति की समस्या,वेबसाइट के पेज खुलने में कई मिनट लगते हैं और dashboard requests timeout हो रही हैं। मुझे इस समस्या का समाधान चाहिए।,technical,high
+TLG-0491,english,latin,False,Refund missing,My refund was promised but the money has not been returned. I tried again but the issue is still happening.,billing,medium
+TLG-0318,bangla,latin,True,Data churi,Mone hocche keu amar personal data churi koreche.,security_incident,urgent
+TLG-0178,hindi,latin,True,Data chori,Mujhe lagta hai kisi ne mera personal data chura liya hai. Please jaldi help karein.,security_incident,urgent
+TLG-0356,bangla,latin,True,Extra charge,Amar bill e na janiye extra charge add kora hoyeche. Ami ei problem er solution chai.,billing,high
+TLG-0585,english,latin,False,Need product information,I would like to know more about your services and features. Could you help me as soon as possible?,other,low
+TLG-0238,bangla,bengali,False,তথ্য চুরি,আমার ব্যক্তিগত তথ্য কেউ চুরি করেছে বলে সন্দেহ হচ্ছে। দয়া করে আমার সমস্যাটি পরীক্ষা করুন।,security_incident,urgent
+TLG-0069,hindi,devanagari,False,अकाउंट बंद करना है,मैं अपना अकाउंट स्थायी रूप से बंद करना चाहता हूं और इसकी प्रक्रिया जानना चाहता हूं। कृपया जल्द से जल्द मदद करें।,account,low
+TLG-0165,hindi,latin,True,Jankari chahiye,Mujhe aapki service aur features ke baare me jankari chahiye. Please jaldi help karein.,other,low
+TLG-0212,bangla,bengali,False,ওয়েবসাইটের গতি সমস্যা,ওয়েবসাইটের পেজ খুলতে কয়েক মিনিট লাগছে এবং dashboard requests timeout হচ্ছে।,technical,high
+TLG-0194,hindi,latin,True,Registered mobile number badalna hai,Mujhe account me linked purane mobile number ki jagah naya number add karna hai. Maine dobara try kiya lekin problem abhi bhi hai.,account,low
+TLG-0156,hindi,latin,True,Extra charge,Mere bill me bina bataye extra charge add kiya gaya hai. Mujhe is issue ka solution chahiye.,billing,high
+TLG-0576,english,latin,False,Unexpected charge,An additional charge appeared on my invoice without explanation. I need a solution to this problem.,billing,high
+TLG-0106,hindi,latin,True,Payment kat gaya,Bank se paise kat gaye lekin bill abhi bhi unpaid dikh raha hai.,billing,medium
+TLG-0046,hindi,devanagari,False,Payment कट गया,मेरे बैंक से पैसे कट गए लेकिन बिल अभी भी unpaid दिख रहा है। मुझे इस समस्या का समाधान चाहिए।,billing,medium
+TLG-0190,hindi,latin,True,Complaint,Meri previous complaint ka abhi tak koi reply nahi mila. Maine dobara try kiya lekin problem abhi bhi hai.,other,medium
+TLG-0061,hindi,devanagari,False,गलत बिल बना है,मेरे खाते में इस महीने गलत राशि का बिल आया है। कृपया जांचें। कृपया जल्द से जल्द मदद करें।,billing,low
+TLG-0404,english,latin,False,Forgot password,I forgot my password and need instructions to reset my account credentials.,account,low
+TLG-0159,hindi,latin,True,Profile details change karni hain,Mujhe apne account profile me saved name aur contact information change karni hai. Mujhe is issue ka solution chahiye.,account,low
+TLG-0267,bangla,bengali,False,লগইন সার্ভারে ত্রুটি,সঠিক পাসওয়ার্ড দেওয়ার পরেও authentication server error দেখাচ্ছে। যত তাড়াতাড়ি সম্ভব সাহায্য করুন।,technical,medium
+TLG-0185,hindi,latin,True,Jankari chahiye,Mujhe aapki service aur features ke baare me jankari chahiye. Maine dobara try kiya lekin problem abhi bhi hai.,other,low
+TLG-0091,hindi,devanagari,False,रिफंड नहीं मिला,रिफंड का वादा किया गया था लेकिन अभी तक पैसे वापस नहीं आए। मैंने दोबारा कोशिश की लेकिन समस्या बनी हुई है।,billing,medium
+TLG-0222,bangla,bengali,False,অ্যাপ বারবার বন্ধ হয়ে যাচ্ছে,অ্যাপ খুললেই ক্র্যাশ করছে এবং পরিষেবা ব্যবহার করা যাচ্ছে না। দয়া করে আমার সমস্যাটি পরীক্ষা করুন।,technical,high
+TLG-0064,hindi,devanagari,False,पासवर्ड रीसेट करना है,मैं अपना पासवर्ड भूल गया हूं और अकाउंट credentials reset करने का तरीका जानना चाहता हूं। कृपया जल्द से जल्द मदद करें।,account,low
+TLG-0392,bangla,latin,True,Website performance problem,Website er page khulte koyek minute lagche ebong dashboard requests timeout hocche. Abar try korechi kintu problem ekhono ache.,technical,high
+TLG-0450,english,latin,False,Unresolved complaint,I have not received a response to my previous complaint. I need a solution to this problem.,other,medium
+TLG-0489,english,latin,False,Close my account,I want to permanently close my account and need information about the account closure process. I tried again but the issue is still happening.,account,low
+TLG-0327,bangla,latin,True,Login server error,Thik password dewar poreo authentication server error dekhacche. Doya kore amar problem ta check korun.,technical,medium
+TLG-0439,english,latin,False,Update personal profile,I need to change my personal name and contact details stored in my account profile. Please investigate this issue.,account,low
+TLG-0381,bangla,latin,True,Bhool bill esheche,Ei mashe amar account e bhool bill esheche. Doya kore check korun. Abar try korechi kintu problem ekhono ache.,billing,low
+TLG-0506,english,latin,False,Payment deducted,The bank deducted my payment but the invoice still shows unpaid. This problem is preventing me from working.,billing,medium
+TLG-0111,hindi,latin,True,Refund nahi mila,Refund ka promise kiya tha lekin paise abhi tak wapas nahi aaye.,billing,medium
+TLG-0286,bangla,bengali,False,পেমেন্ট কাটা হয়েছে,ব্যাংক থেকে টাকা কাটা হয়েছে কিন্তু বিল এখনও বকেয়া দেখাচ্ছে। আবার চেষ্টা করেছি কিন্তু সমস্যা এখনও রয়েছে।,billing,medium
+TLG-0188,hindi,latin,True,Ransomware attack,Mere computer ki files ransomware se lock ho gayi hain. Maine dobara try kiya lekin problem abhi bhi hai.,security_incident,urgent
+TLG-0150,hindi,latin,True,Complaint,Meri previous complaint ka abhi tak koi reply nahi mila. Mujhe is issue ka solution chahiye.,other,medium
+TLG-0362,bangla,latin,True,App bar bar bondho hoye jacche,App khultei crash korche ebong service use kora jacche na. Please taratari help korun.,technical,high
+TLG-0428,english,latin,False,Ransomware attack,My computer files have been locked by ransomware. Please investigate this issue.,security_incident,urgent
+TLG-0256,bangla,bengali,False,অতিরিক্ত চার্জ,আমার বিলে না জানিয়ে অতিরিক্ত চার্জ যোগ করা হয়েছে। আমি এই সমস্যার সমাধান চাই।,billing,high
+TLG-0519,english,latin,False,Update personal profile,I need to change my personal name and contact details stored in my account profile. This problem is preventing me from working.,account,low
+TLG-0177,hindi,latin,True,File upload fail ho raha hai,Document upload karne par server error aata hai aur file server tak nahi pahunchti. Please jaldi help karein.,technical,medium
+TLG-0020,hindi,devanagari,False,संपर्क जानकारी,मुझे सहायता टीम से संपर्क करने का तरीका बताएं।,other,low
+TLG-0029,hindi,devanagari,False,अकाउंट बंद करना है,मैं अपना अकाउंट स्थायी रूप से बंद करना चाहता हूं और इसकी प्रक्रिया जानना चाहता हूं। कृपया मेरी समस्या की जांच करें।,account,low
+TLG-0228,bangla,bengali,False,র‍্যানসমওয়্যার আক্রমণ,আমার কম্পিউটারের ফাইল র‍্যানসমওয়্যারে লক হয়ে গেছে। দয়া করে আমার সমস্যাটি পরীক্ষা করুন।,security_incident,urgent
+TLG-0144,hindi,latin,True,Password reset karna hai,Main password bhool gaya hoon aur account credentials reset karne ka tarika janna chahta hoon. Mujhe is issue ka solution chahiye.,account,low
+TLG-0310,bangla,latin,True,Complaint,Amar ager complaint er ekhono kono reply paini.,other,medium
+TLG-0581,english,latin,False,Incorrect invoice,My account received an incorrect invoice this month. Please investigate. Could you help me as soon as possible?,billing,low
+TLG-0216,bangla,bengali,False,অতিরিক্ত চার্জ,আমার বিলে না জানিয়ে অতিরিক্ত চার্জ যোগ করা হয়েছে।,billing,high
+TLG-0114,hindi,latin,True,Registered mobile number badalna hai,Mujhe account me linked purane mobile number ki jagah naya number add karna hai.,account,low
+TLG-0502,english,latin,False,Application keeps crashing,The application crashes every time I launch it and the service becomes unavailable. This problem is preventing me from working.,technical,high
+TLG-0412,english,latin,False,Website performance issue,The website takes several minutes to load pages and dashboard requests frequently time out.,technical,high
+TLG-0583,english,latin,False,My account was hacked,An unknown person has gained access to my account. Could you help me as soon as possible?,security_incident,urgent
+TLG-0403,english,latin,False,My account was hacked,An unknown person has gained access to my account.,security_incident,urgent
+TLG-0314,bangla,latin,True,Registered mobile number change,Amar account e linked purono mobile number er bodole notun number add korte chai.,account,low
+TLG-0432,english,latin,False,Website performance issue,The website takes several minutes to load pages and dashboard requests frequently time out. Please investigate this issue.,technical,high
+TLG-0012,hindi,devanagari,False,वेबसाइट की गति की समस्या,वेबसाइट के पेज खुलने में कई मिनट लगते हैं और dashboard requests timeout हो रही हैं।,technical,high
+TLG-0498,english,latin,False,Suspected data theft,I suspect someone has stolen my personal data. I tried again but the issue is still happening.,security_incident,urgent
+TLG-0401,english,latin,False,Incorrect invoice,My account received an incorrect invoice this month. Please investigate.,billing,low
+TLG-0309,bangla,latin,True,Account bondho korte chai,Ami permanently amar account close korte chai ebong er process jante chai.,account,low
+TLG-0024,hindi,devanagari,False,पासवर्ड रीसेट करना है,मैं अपना पासवर्ड भूल गया हूं और अकाउंट credentials reset करने का तरीका जानना चाहता हूं। कृपया मेरी समस्या की जांच करें।,account,low
+TLG-0014,hindi,devanagari,False,रजिस्टर्ड मोबाइल नंबर बदलना है,मुझे अपने अकाउंट में दर्ज पुराने मोबाइल नंबर की जगह नया नंबर जोड़ना है।,account,low
+TLG-0523,english,latin,False,My account was hacked,An unknown person has gained access to my account. Please let me know what I should do next.,security_incident,urgent
+TLG-0126,hindi,latin,True,Payment kat gaya,Bank se paise kat gaye lekin bill abhi bhi unpaid dikh raha hai. Kripya meri problem check karein.,billing,medium
+TLG-0475,english,latin,False,Service suggestion,I would like to suggest an improvement to your service. Could you help me as soon as possible?,other,low
+TLG-0504,english,latin,False,Forgot password,I forgot my password and need instructions to reset my account credentials. This problem is preventing me from working.,account,low
+TLG-0163,hindi,latin,True,Mera account hack ho gaya,Kisi unknown person ne mere account me access le liya hai. Please jaldi help karein.,security_incident,urgent
+TLG-0535,english,latin,False,Service suggestion,I would like to suggest an improvement to your service. Please let me know what I should do next.,other,low
+TLG-0053,hindi,devanagari,False,अनजान लॉगिन,मेरे खाते में अनजान जगह से लॉगिन हुआ है। मुझे इस समस्या का समाधान चाहिए।,security_incident,urgent
+TLG-0088,hindi,devanagari,False,Ransomware attack,मेरे कंप्यूटर की फाइलें ransomware से लॉक हो गई हैं। मैंने दोबारा कोशिश की लेकिन समस्या बनी हुई है।,security_incident,urgent
+TLG-0184,hindi,latin,True,Password reset karna hai,Main password bhool gaya hoon aur account credentials reset karne ka tarika janna chahta hoon. Maine dobara try kiya lekin problem abhi bhi hai.,account,low
+TLG-0054,hindi,devanagari,False,रजिस्टर्ड मोबाइल नंबर बदलना है,मुझे अपने अकाउंट में दर्ज पुराने मोबाइल नंबर की जगह नया नंबर जोड़ना है। मुझे इस समस्या का समाधान चाहिए।,account,low
+TLG-0155,hindi,latin,True,Suggestion,Aapki service better banane ke liye ek suggestion dena chahta hoon. Mujhe is issue ka solution chahiye.,other,low
+TLG-0246,bangla,bengali,False,পেমেন্ট কাটা হয়েছে,ব্যাংক থেকে টাকা কাটা হয়েছে কিন্তু বিল এখনও বকেয়া দেখাচ্ছে। আমি এই সমস্যার সমাধান চাই।,billing,medium
+TLG-0070,hindi,devanagari,False,शिकायत,मेरी पिछली शिकायत का अभी तक कोई जवाब नहीं मिला है। कृपया जल्द से जल्द मदद करें।,other,medium
+TLG-0040,hindi,devanagari,False,संपर्क जानकारी,मुझे सहायता टीम से संपर्क करने का तरीका बताएं। कृपया मेरी समस्या की जांच करें।,other,low
+TLG-0531,english,latin,False,Refund missing,My refund was promised but the money has not been returned. Please let me know what I should do next.,billing,medium
+TLG-0191,hindi,latin,True,Refund nahi mila,Refund ka promise kiya tha lekin paise abhi tak wapas nahi aaye. Maine dobara try kiya lekin problem abhi bhi hai.,billing,medium
+TLG-0342,bangla,latin,True,App bar bar bondho hoye jacche,App khultei crash korche ebong service use kora jacche na. Ami ei problem er solution chai.,technical,high
+TLG-0283,bangla,bengali,False,আমার অ্যাকাউন্ট হ্যাক হয়েছে,একজন অজানা ব্যক্তি আমার অ্যাকাউন্টে প্রবেশ করেছে। আবার চেষ্টা করেছি কিন্তু সমস্যা এখনও রয়েছে।,security_incident,urgent
+TLG-0248,bangla,bengali,False,র‍্যানসমওয়্যার আক্রমণ,আমার কম্পিউটারের ফাইল র‍্যানসমওয়্যারে লক হয়ে গেছে। আমি এই সমস্যার সমাধান চাই।,security_incident,urgent
+TLG-0292,bangla,bengali,False,ওয়েবসাইটের গতি সমস্যা,ওয়েবসাইটের পেজ খুলতে কয়েক মিনিট লাগছে এবং dashboard requests timeout হচ্ছে। আবার চেষ্টা করেছি কিন্তু সমস্যা এখনও রয়েছে।,technical,high
+TLG-0027,hindi,devanagari,False,लॉगिन सर्वर में त्रुटि,सही पासवर्ड डालने पर भी authentication server error दे रहा है। कृपया मेरी समस्या की जांच करें।,technical,medium
+TLG-0367,bangla,latin,True,Login server error,Thik password dewar poreo authentication server error dekhacche. Please taratari help korun.,technical,medium
+TLG-0077,hindi,devanagari,False,फाइल अपलोड विफल,डॉक्यूमेंट अपलोड करने पर server error आता है और फाइल server तक नहीं पहुंचती। कृपया जल्द से जल्द मदद करें।,technical,medium
+TLG-0142,hindi,latin,True,App baar baar crash ho raha hai,App open karte hi crash ho jata hai aur service available nahi rehti. Mujhe is issue ka solution chahiye.,technical,high
+TLG-0210,bangla,bengali,False,অভিযোগ,আমার আগের অভিযোগের এখনও কোনো উত্তর পাইনি।,other,medium
+TLG-0171,hindi,latin,True,Refund nahi mila,Refund ka promise kiya tha lekin paise abhi tak wapas nahi aaye. Please jaldi help karein.,billing,medium
+TLG-0003,hindi,devanagari,False,मेरा अकाउंट हैक हो गया,किसी अनजान व्यक्ति ने मेरे अकाउंट में प्रवेश किया है।,security_incident,urgent
+TLG-0365,bangla,latin,True,Information chai,Apnader service ebong features somporke jante chai. Please taratari help korun.,other,low
+TLG-0533,english,latin,False,Unknown login detected,I noticed a login to my account from an unknown location. Please let me know what I should do next.,security_incident,urgent
+TLG-0508,english,latin,False,Ransomware attack,My computer files have been locked by ransomware. This problem is preventing me from working.,security_incident,urgent
+TLG-0157,hindi,latin,True,File upload fail ho raha hai,Document upload karne par server error aata hai aur file server tak nahi pahunchti. Mujhe is issue ka solution chahiye.,technical,medium
+TLG-0078,hindi,devanagari,False,डेटा चोरी,मुझे शक है कि किसी ने मेरा निजी डेटा चुरा लिया है। कृपया जल्द से जल्द मदद करें।,security_incident,urgent
+TLG-0181,hindi,latin,True,Galat bill bana hai,Mere account me is mahine galat amount ka bill aaya hai. Maine dobara try kiya lekin problem abhi bhi hai.,billing,low
+TLG-0140,hindi,latin,True,Contact details,Mujhe support team se contact karne ka tarika bataiye. Kripya meri problem check karein.,other,low
+TLG-0214,bangla,bengali,False,নিবন্ধিত মোবাইল নম্বর পরিবর্তন,আমার অ্যাকাউন্টে যুক্ত পুরোনো মোবাইল নম্বরের পরিবর্তে নতুন নম্বর যোগ করতে চাই।,account,low
+TLG-0376,bangla,latin,True,Extra charge,Amar bill e na janiye extra charge add kora hoyeche. Please taratari help korun.,billing,high
+TLG-0419,english,latin,False,Update personal profile,I need to change my personal name and contact details stored in my account profile.,account,low
+TLG-0073,hindi,devanagari,False,अनजान लॉगिन,मेरे खाते में अनजान जगह से लॉगिन हुआ है। कृपया जल्द से जल्द मदद करें।,security_incident,urgent
+TLG-0567,english,latin,False,Login service error,The authentication service returns a server error even when I enter the correct credentials. I need a solution to this problem.,technical,medium
+TLG-0063,hindi,devanagari,False,मेरा अकाउंट हैक हो गया,किसी अनजान व्यक्ति ने मेरे अकाउंट में प्रवेश किया है। कृपया जल्द से जल्द मदद करें।,security_incident,urgent
+TLG-0408,english,latin,False,Ransomware attack,My computer files have been locked by ransomware.,security_incident,urgent
+TLG-0018,hindi,devanagari,False,डेटा चोरी,मुझे शक है कि किसी ने मेरा निजी डेटा चुरा लिया है।,security_incident,urgent
+TLG-0579,english,latin,False,Update personal profile,I need to change my personal name and contact details stored in my account profile. I need a solution to this problem.,account,low
+TLG-0592,english,latin,False,Website performance issue,The website takes several minutes to load pages and dashboard requests frequently time out. Could you help me as soon as possible?,technical,high
+TLG-0547,english,latin,False,Login service error,The authentication service returns a server error even when I enter the correct credentials. Please investigate this issue.,technical,medium
+TLG-0034,hindi,devanagari,False,रजिस्टर्ड मोबाइल नंबर बदलना है,मुझे अपने अकाउंट में दर्ज पुराने मोबाइल नंबर की जगह नया नंबर जोड़ना है। कृपया मेरी समस्या की जांच करें।,account,low
+TLG-0262,bangla,bengali,False,অ্যাপ বারবার বন্ধ হয়ে যাচ্ছে,অ্যাপ খুললেই ক্র্যাশ করছে এবং পরিষেবা ব্যবহার করা যাচ্ছে না। যত তাড়াতাড়ি সম্ভব সাহায্য করুন।,technical,high
+TLG-0130,hindi,latin,True,Complaint,Meri previous complaint ka abhi tak koi reply nahi mila. Kripya meri problem check karein.,other,medium
+TLG-0448,english,latin,False,Ransomware attack,My computer files have been locked by ransomware. I need a solution to this problem.,security_incident,urgent
+TLG-0138,hindi,latin,True,Data chori,Mujhe lagta hai kisi ne mera personal data chura liya hai. Kripya meri problem check karein.,security_incident,urgent
+TLG-0019,hindi,devanagari,False,प्रोफाइल की जानकारी बदलनी है,मुझे अपने अकाउंट प्रोफाइल में दर्ज नाम और संपर्क जानकारी बदलनी है।,account,low
+TLG-0509,english,latin,False,Close my account,I want to permanently close my account and need information about the account closure process. This problem is preventing me from working.,account,low
+TLG-0145,hindi,latin,True,Jankari chahiye,Mujhe aapki service aur features ke baare me jankari chahiye. Mujhe is issue ka solution chahiye.,other,low
+TLG-0543,english,latin,False,My account was hacked,An unknown person has gained access to my account. Please investigate this issue.,security_incident,urgent
+TLG-0442,english,latin,False,Application keeps crashing,The application crashes every time I launch it and the service becomes unavailable. I need a solution to this problem.,technical,high
+TLG-0005,hindi,devanagari,False,जानकारी चाहिए,मुझे आपकी सेवा और उसकी सुविधाओं के बारे में जानकारी चाहिए।,other,low
+TLG-0038,hindi,devanagari,False,डेटा चोरी,मुझे शक है कि किसी ने मेरा निजी डेटा चुरा लिया है। कृपया मेरी समस्या की जांच करें।,security_incident,urgent
+TLG-0269,bangla,bengali,False,অ্যাকাউন্ট বন্ধ করতে চাই,আমি স্থায়ীভাবে আমার অ্যাকাউন্ট বন্ধ করতে চাই এবং এর পদ্ধতি জানতে চাই। যত তাড়াতাড়ি সম্ভব সাহায্য করুন।,account,low
+TLG-0526,english,latin,False,Payment deducted,The bank deducted my payment but the invoice still shows unpaid. Please let me know what I should do next.,billing,medium
+TLG-0154,hindi,latin,True,Registered mobile number badalna hai,Mujhe account me linked purane mobile number ki jagah naya number add karna hai. Mujhe is issue ka solution chahiye.,account,low
+TLG-0358,bangla,latin,True,Data churi,Mone hocche keu amar personal data churi koreche. Ami ei problem er solution chai.,security_incident,urgent
+TLG-0203,bangla,bengali,False,আমার অ্যাকাউন্ট হ্যাক হয়েছে,একজন অজানা ব্যক্তি আমার অ্যাকাউন্টে প্রবেশ করেছে।,security_incident,urgent
+TLG-0303,bangla,latin,True,Amar account hack hoyeche,Ekjon unknown person amar account e access niyeche.,security_incident,urgent
+TLG-0423,english,latin,False,My account was hacked,An unknown person has gained access to my account. Please investigate this issue.,security_incident,urgent
+TLG-0290,bangla,bengali,False,অভিযোগ,আমার আগের অভিযোগের এখনও কোনো উত্তর পাইনি। আবার চেষ্টা করেছি কিন্তু সমস্যা এখনও রয়েছে।,other,medium
+TLG-0568,english,latin,False,Ransomware attack,My computer files have been locked by ransomware. I need a solution to this problem.,security_incident,urgent
+TLG-0134,hindi,latin,True,Registered mobile number badalna hai,Mujhe account me linked purane mobile number ki jagah naya number add karna hai. Kripya meri problem check karein.,account,low
+TLG-0162,hindi,latin,True,App baar baar crash ho raha hai,App open karte hi crash ho jata hai aur service available nahi rehti. Please jaldi help karein.,technical,high
+TLG-0268,bangla,bengali,False,র‍্যানসমওয়্যার আক্রমণ,আমার কম্পিউটারের ফাইল র‍্যানসমওয়্যারে লক হয়ে গেছে। যত তাড়াতাড়ি সম্ভব সাহায্য করুন।,security_incident,urgent
+TLG-0538,english,latin,False,Suspected data theft,I suspect someone has stolen my personal data. Please let me know what I should do next.,security_incident,urgent
+TLG-0281,bangla,bengali,False,ভুল বিল এসেছে,এই মাসে আমার অ্যাকাউন্টে ভুল বিল এসেছে। দয়া করে পরীক্ষা করুন। আবার চেষ্টা করেছি কিন্তু সমস্যা এখনও রয়েছে।,billing,low
+TLG-0021,hindi,devanagari,False,गलत बिल बना है,मेरे खाते में इस महीने गलत राशि का बिल आया है। कृपया जांचें। कृपया मेरी समस्या की जांच करें।,billing,low
+TLG-0467,english,latin,False,Login service error,The authentication service returns a server error even when I enter the correct credentials. Could you help me as soon as possible?,technical,medium
+TLG-0386,bangla,latin,True,Payment kete geche,Bank theke taka keteche kintu bill ekhono due dekhacche. Abar try korechi kintu problem ekhono ache.,billing,medium
+TLG-0337,bangla,latin,True,File upload fail,Document upload korle server error asche ebong file server porjonto pouchacche na. Doya kore amar problem ta check korun.,technical,medium
+TLG-0121,hindi,latin,True,Galat bill bana hai,Mere account me is mahine galat amount ka bill aaya hai. Kripya meri problem check karein.,billing,low
+TLG-0469,english,latin,False,Close my account,I want to permanently close my account and need information about the account closure process. Could you help me as soon as possible?,account,low
+TLG-0415,english,latin,False,Service suggestion,I would like to suggest an improvement to your service.,other,low
+TLG-0588,english,latin,False,Ransomware attack,My computer files have been locked by ransomware. Could you help me as soon as possible?,security_incident,urgent
+TLG-0042,hindi,devanagari,False,ऐप बार बार बंद हो रहा है,ऐप खोलते ही क्रैश हो जाता है और सेवा उपलब्ध नहीं रहती। मुझे इस समस्या का समाधान चाहिए।,technical,high
+TLG-0497,english,latin,False,File upload failure,The document upload service returns an error and uploaded files never reach the server. I tried again but the issue is still happening.,technical,medium
+TLG-0289,bangla,bengali,False,অ্যাকাউন্ট বন্ধ করতে চাই,আমি স্থায়ীভাবে আমার অ্যাকাউন্ট বন্ধ করতে চাই এবং এর পদ্ধতি জানতে চাই। আবার চেষ্টা করেছি কিন্তু সমস্যা এখনও রয়েছে।,account,low
+TLG-0459,english,latin,False,Update personal profile,I need to change my personal name and contact details stored in my account profile. I need a solution to this problem.,account,low
+TLG-0574,english,latin,False,Change registered phone number,I need to replace the old phone number registered in my account with a new number. I need a solution to this problem.,account,low
+TLG-0258,bangla,bengali,False,তথ্য চুরি,আমার ব্যক্তিগত তথ্য কেউ চুরি করেছে বলে সন্দেহ হচ্ছে। আমি এই সমস্যার সমাধান চাই।,security_incident,urgent
+TLG-0245,bangla,bengali,False,তথ্য জানতে চাই,আপনাদের পরিষেবা এবং সুবিধা সম্পর্কে জানতে চাই। আমি এই সমস্যার সমাধান চাই।,other,low
+TLG-0319,bangla,latin,True,Profile information change,Amar account profile e saved name ebong contact information change korte chai.,account,low
+TLG-0357,bangla,latin,True,File upload fail,Document upload korle server error asche ebong file server porjonto pouchacche na. Ami ei problem er solution chai.,technical,medium
+TLG-0161,hindi,latin,True,Galat bill bana hai,Mere account me is mahine galat amount ka bill aaya hai. Please jaldi help karein.,billing,low
+TLG-0348,bangla,latin,True,Ransomware attack,Amar computer er file ransomware diye lock hoye geche. Ami ei problem er solution chai.,security_incident,urgent
+TLG-0278,bangla,bengali,False,তথ্য চুরি,আমার ব্যক্তিগত তথ্য কেউ চুরি করেছে বলে সন্দেহ হচ্ছে। যত তাড়াতাড়ি সম্ভব সাহায্য করুন।,security_incident,urgent
+TLG-0422,english,latin,False,Application keeps crashing,The application crashes every time I launch it and the service becomes unavailable. Please investigate this issue.,technical,high
+TLG-0112,hindi,latin,True,Website performance issue,Website ke pages khulne me kai minute lagte hain aur dashboard requests timeout ho rahi hain.,technical,high
+TLG-0152,hindi,latin,True,Website performance issue,Website ke pages khulne me kai minute lagte hain aur dashboard requests timeout ho rahi hain. Mujhe is issue ka solution chahiye.,technical,high
+TLG-0332,bangla,latin,True,Website performance problem,Website er page khulte koyek minute lagche ebong dashboard requests timeout hocche. Doya kore amar problem ta check korun.,technical,high
+TLG-0080,hindi,devanagari,False,संपर्क जानकारी,मुझे सहायता टीम से संपर्क करने का तरीका बताएं। कृपया जल्द से जल्द मदद करें।,other,low
+TLG-0250,bangla,bengali,False,অভিযোগ,আমার আগের অভিযোগের এখনও কোনো উত্তর পাইনি। আমি এই সমস্যার সমাধান চাই।,other,medium
+TLG-0544,english,latin,False,Forgot password,I forgot my password and need instructions to reset my account credentials. Please investigate this issue.,account,low
+TLG-0443,english,latin,False,My account was hacked,An unknown person has gained access to my account. I need a solution to this problem.,security_incident,urgent
+TLG-0514,english,latin,False,Change registered phone number,I need to replace the old phone number registered in my account with a new number. This problem is preventing me from working.,account,low
+TLG-0458,english,latin,False,Suspected data theft,I suspect someone has stolen my personal data. I need a solution to this problem.,security_incident,urgent
+TLG-0405,english,latin,False,Need product information,I would like to know more about your services and features.,other,low
+TLG-0200,hindi,latin,True,Contact details,Mujhe support team se contact karne ka tarika bataiye. Maine dobara try kiya lekin problem abhi bhi hai.,other,low
+TLG-0457,english,latin,False,File upload failure,The document upload service returns an error and uploaded files never reach the server. I need a solution to this problem.,technical,medium
+TLG-0195,hindi,latin,True,Suggestion,Aapki service better banane ke liye ek suggestion dena chahta hoon. Maine dobara try kiya lekin problem abhi bhi hai.,other,low
+TLG-0487,english,latin,False,Login service error,The authentication service returns a server error even when I enter the correct credentials. I tried again but the issue is still happening.,technical,medium
+TLG-0554,english,latin,False,Change registered phone number,I need to replace the old phone number registered in my account with a new number. Please investigate this issue.,account,low
+TLG-0206,bangla,bengali,False,পেমেন্ট কাটা হয়েছে,ব্যাংক থেকে টাকা কাটা হয়েছে কিন্তু বিল এখনও বকেয়া দেখাচ্ছে।,billing,medium
+TLG-0360,bangla,latin,True,Contact details,Support team er sathe contact korar upay bolun. Ami ei problem er solution chai.,other,low
+TLG-0247,bangla,bengali,False,লগইন সার্ভারে ত্রুটি,সঠিক পাসওয়ার্ড দেওয়ার পরেও authentication server error দেখাচ্ছে। আমি এই সমস্যার সমাধান চাই।,technical,medium
+TLG-0361,bangla,latin,True,Bhool bill esheche,Ei mashe amar account e bhool bill esheche. Doya kore check korun. Please taratari help korun.,billing,low
+TLG-0352,bangla,latin,True,Website performance problem,Website er page khulte koyek minute lagche ebong dashboard requests timeout hocche. Ami ei problem er solution chai.,technical,high
+TLG-0086,hindi,devanagari,False,Payment कट गया,मेरे बैंक से पैसे कट गए लेकिन बिल अभी भी unpaid दिख रहा है। मैंने दोबारा कोशिश की लेकिन समस्या बनी हुई है।,billing,medium
+TLG-0539,english,latin,False,Update personal profile,I need to change my personal name and contact details stored in my account profile. Please let me know what I should do next.,account,low
+TLG-0048,hindi,devanagari,False,Ransomware attack,मेरे कंप्यूटर की फाइलें ransomware से लॉक हो गई हैं। मुझे इस समस्या का समाधान चाहिए।,security_incident,urgent
+TLG-0008,hindi,devanagari,False,Ransomware attack,मेरे कंप्यूटर की फाइलें ransomware से लॉक हो गई हैं।,security_incident,urgent
+TLG-0359,bangla,latin,True,Profile information change,Amar account profile e saved name ebong contact information change korte chai. Ami ei problem er solution chai.,account,low
+TLG-0599,english,latin,False,Update personal profile,I need to change my personal name and contact details stored in my account profile. Could you help me as soon as possible?,account,low
+TLG-0339,bangla,latin,True,Profile information change,Amar account profile e saved name ebong contact information change korte chai. Doya kore amar problem ta check korun.,account,low
+TLG-0407,english,latin,False,Login service error,The authentication service returns a server error even when I enter the correct credentials.,technical,medium
+TLG-0227,bangla,bengali,False,লগইন সার্ভারে ত্রুটি,সঠিক পাসওয়ার্ড দেওয়ার পরেও authentication server error দেখাচ্ছে। দয়া করে আমার সমস্যাটি পরীক্ষা করুন।,technical,medium
+TLG-0039,hindi,devanagari,False,प्रोफाइल की जानकारी बदलनी है,मुझे अपने अकाउंट प्रोफाइल में दर्ज नाम और संपर्क जानकारी बदलनी है। कृपया मेरी समस्या की जांच करें।,account,low
+TLG-0334,bangla,latin,True,Registered mobile number change,Amar account e linked purono mobile number er bodole notun number add korte chai. Doya kore amar problem ta check korun.,account,low
+TLG-0237,bangla,bengali,False,ফাইল আপলোড ব্যর্থ,ডকুমেন্ট আপলোড করলে server error আসছে এবং ফাইল server পর্যন্ত পৌঁছাচ্ছে না। দয়া করে আমার সমস্যাটি পরীক্ষা করুন।,technical,medium
+TLG-0373,bangla,latin,True,Unknown login,Amar account e unknown location theke login hoyeche. Please taratari help korun.,security_incident,urgent
+TLG-0094,hindi,devanagari,False,रजिस्टर्ड मोबाइल नंबर बदलना है,मुझे अपने अकाउंट में दर्ज पुराने मोबाइल नंबर की जगह नया नंबर जोड़ना है। मैंने दोबारा कोशिश की लेकिन समस्या बनी हुई है।,account,low
+TLG-0569,english,latin,False,Close my account,I want to permanently close my account and need information about the account closure process. I need a solution to this problem.,account,low
+TLG-0552,english,latin,False,Website performance issue,The website takes several minutes to load pages and dashboard requests frequently time out. Please investigate this issue.,technical,high
+TLG-0230,bangla,bengali,False,অভিযোগ,আমার আগের অভিযোগের এখনও কোনো উত্তর পাইনি। দয়া করে আমার সমস্যাটি পরীক্ষা করুন।,other,medium
+TLG-0468,english,latin,False,Ransomware attack,My computer files have been locked by ransomware. Could you help me as soon as possible?,security_incident,urgent
+TLG-0351,bangla,latin,True,Refund paini,Refund dewar kotha chilo kintu ekhono taka ferot paini. Ami ei problem er solution chai.,billing,medium
+TLG-0099,hindi,devanagari,False,प्रोफाइल की जानकारी बदलनी है,मुझे अपने अकाउंट प्रोफाइल में दर्ज नाम और संपर्क जानकारी बदलनी है। मैंने दोबारा कोशिश की लेकिन समस्या बनी हुई है।,account,low
+TLG-0558,english,latin,False,Suspected data theft,I suspect someone has stolen my personal data. Please investigate this issue.,security_incident,urgent
+TLG-0056,hindi,devanagari,False,Extra charge,मेरे बिल में बिना जानकारी के अतिरिक्त शुल्क जोड़ा गया है। मुझे इस समस्या का समाधान चाहिए।,billing,high
+TLG-0510,english,latin,False,Unresolved complaint,I have not received a response to my previous complaint. This problem is preventing me from working.,other,medium
+TLG-0207,bangla,bengali,False,লগইন সার্ভারে ত্রুটি,সঠিক পাসওয়ার্ড দেওয়ার পরেও authentication server error দেখাচ্ছে।,technical,medium
+TLG-0032,hindi,devanagari,False,वेबसाइट की गति की समस्या,वेबसाइट के पेज खुलने में कई मिनट लगते हैं और dashboard requests timeout हो रही हैं। कृपया मेरी समस्या की जांच करें।,technical,high
+TLG-0051,hindi,devanagari,False,रिफंड नहीं मिला,रिफंड का वादा किया गया था लेकिन अभी तक पैसे वापस नहीं आए। मुझे इस समस्या का समाधान चाहिए।,billing,medium
+TLG-0331,bangla,latin,True,Refund paini,Refund dewar kotha chilo kintu ekhono taka ferot paini. Doya kore amar problem ta check korun.,billing,medium
+TLG-0335,bangla,latin,True,Suggestion,Apnader service improve korar jonno ekta suggestion dite chai. Doya kore amar problem ta check korun.,other,low
+TLG-0584,english,latin,False,Forgot password,I forgot my password and need instructions to reset my account credentials. Could you help me as soon as possible?,account,low
+TLG-0479,english,latin,False,Update personal profile,I need to change my personal name and contact details stored in my account profile. Could you help me as soon as possible?,account,low
+TLG-0211,bangla,bengali,False,রিফান্ড পাইনি,রিফান্ড দেওয়ার কথা ছিল কিন্তু এখনও টাকা ফেরত পাইনি।,billing,medium
+TLG-0402,english,latin,False,Application keeps crashing,The application crashes every time I launch it and the service becomes unavailable.,technical,high
+TLG-0182,hindi,latin,True,App baar baar crash ho raha hai,App open karte hi crash ho jata hai aur service available nahi rehti. Maine dobara try kiya lekin problem abhi bhi hai.,technical,high
+TLG-0570,english,latin,False,Unresolved complaint,I have not received a response to my previous complaint. I need a solution to this problem.,other,medium
+TLG-0409,english,latin,False,Close my account,I want to permanently close my account and need information about the account closure process.,account,low
+TLG-0050,hindi,devanagari,False,शिकायत,मेरी पिछली शिकायत का अभी तक कोई जवाब नहीं मिला है। मुझे इस समस्या का समाधान चाहिए।,other,medium
+TLG-0049,hindi,devanagari,False,अकाउंट बंद करना है,मैं अपना अकाउंट स्थायी रूप से बंद करना चाहता हूं और इसकी प्रक्रिया जानना चाहता हूं। मुझे इस समस्या का समाधान चाहिए।,account,low
+TLG-0098,hindi,devanagari,False,डेटा चोरी,मुझे शक है कि किसी ने मेरा निजी डेटा चुरा लिया है। मैंने दोबारा कोशिश की लेकिन समस्या बनी हुई है।,security_incident,urgent
+TLG-0209,bangla,bengali,False,অ্যাকাউন্ট বন্ধ করতে চাই,আমি স্থায়ীভাবে আমার অ্যাকাউন্ট বন্ধ করতে চাই এবং এর পদ্ধতি জানতে চাই।,account,low
+TLG-0355,bangla,latin,True,Suggestion,Apnader service improve korar jonno ekta suggestion dite chai. Ami ei problem er solution chai.,other,low
+TLG-0125,hindi,latin,True,Jankari chahiye,Mujhe aapki service aur features ke baare me jankari chahiye. Kripya meri problem check karein.,other,low
+TLG-0243,bangla,bengali,False,আমার অ্যাকাউন্ট হ্যাক হয়েছে,একজন অজানা ব্যক্তি আমার অ্যাকাউন্টে প্রবেশ করেছে। আমি এই সমস্যার সমাধান চাই।,security_incident,urgent
+TLG-0296,bangla,bengali,False,অতিরিক্ত চার্জ,আমার বিলে না জানিয়ে অতিরিক্ত চার্জ যোগ করা হয়েছে। আবার চেষ্টা করেছি কিন্তু সমস্যা এখনও রয়েছে।,billing,high
+TLG-0293,bangla,bengali,False,অজানা লগইন,আমার অ্যাকাউন্টে অজানা স্থান থেকে লগইন হয়েছে। আবার চেষ্টা করেছি কিন্তু সমস্যা এখনও রয়েছে।,security_incident,urgent
+TLG-0521,english,latin,False,Incorrect invoice,My account received an incorrect invoice this month. Please investigate. Please let me know what I should do next.,billing,low
+TLG-0400,bangla,latin,True,Contact details,Support team er sathe contact korar upay bolun. Abar try korechi kintu problem ekhono ache.,other,low
+TLG-0110,hindi,latin,True,Complaint,Meri previous complaint ka abhi tak koi reply nahi mila.,other,medium
+TLG-0416,english,latin,False,Unexpected charge,An additional charge appeared on my invoice without explanation.,billing,high
+TLG-0343,bangla,latin,True,Amar account hack hoyeche,Ekjon unknown person amar account e access niyeche. Ami ei problem er solution chai.,security_incident,urgent
+TLG-0517,english,latin,False,File upload failure,The document upload service returns an error and uploaded files never reach the server. This problem is preventing me from working.,technical,medium
+TLG-0122,hindi,latin,True,App baar baar crash ho raha hai,App open karte hi crash ho jata hai aur service available nahi rehti. Kripya meri problem check karein.,technical,high
+TLG-0264,bangla,bengali,False,পাসওয়ার্ড রিসেট করতে চাই,আমি পাসওয়ার্ড ভুলে গেছি এবং অ্যাকাউন্টের credentials reset করার পদ্ধতি জানতে চাই। যত তাড়াতাড়ি সম্ভব সাহায্য করুন।,account,low
+TLG-0398,bangla,latin,True,Data churi,Mone hocche keu amar personal data churi koreche. Abar try korechi kintu problem ekhono ache.,security_incident,urgent
+TLG-0170,hindi,latin,True,Complaint,Meri previous complaint ka abhi tak koi reply nahi mila. Please jaldi help karein.,other,medium
+TLG-0017,hindi,devanagari,False,फाइल अपलोड विफल,डॉक्यूमेंट अपलोड करने पर server error आता है और फाइल server तक नहीं पहुंचती।,technical,medium
+TLG-0035,hindi,devanagari,False,सुझाव,आपकी सेवा को बेहतर बनाने के लिए एक सुझाव देना चाहता हूं। कृपया मेरी समस्या की जांच करें।,other,low
+TLG-0378,bangla,latin,True,Data churi,Mone hocche keu amar personal data churi koreche. Please taratari help korun.,security_incident,urgent
+TLG-0589,english,latin,False,Close my account,I want to permanently close my account and need information about the account closure process. Could you help me as soon as possible?,account,low
+TLG-0524,english,latin,False,Forgot password,I forgot my password and need instructions to reset my account credentials. Please let me know what I should do next.,account,low
+TLG-0363,bangla,latin,True,Amar account hack hoyeche,Ekjon unknown person amar account e access niyeche. Please taratari help korun.,security_incident,urgent
+TLG-0037,hindi,devanagari,False,फाइल अपलोड विफल,डॉक्यूमेंट अपलोड करने पर server error आता है और फाइल server तक नहीं पहुंचती। कृपया मेरी समस्या की जांच करें।,technical,medium
+TLG-0004,hindi,devanagari,False,पासवर्ड रीसेट करना है,मैं अपना पासवर्ड भूल गया हूं और अकाउंट credentials reset करने का तरीका जानना चाहता हूं।,account,low
+TLG-0499,english,latin,False,Update personal profile,I need to change my personal name and contact details stored in my account profile. I tried again but the issue is still happening.,account,low
+TLG-0540,english,latin,False,Support contact details,Please tell me how to contact the support team. Please let me know what I should do next.,other,low
+TLG-0118,hindi,latin,True,Data chori,Mujhe lagta hai kisi ne mera personal data chura liya hai.,security_incident,urgent
+TLG-0476,english,latin,False,Unexpected charge,An additional charge appeared on my invoice without explanation. Could you help me as soon as possible?,billing,high
+TLG-0302,bangla,latin,True,App bar bar bondho hoye jacche,App khultei crash korche ebong service use kora jacche na.,technical,high
+TLG-0011,hindi,devanagari,False,रिफंड नहीं मिला,रिफंड का वादा किया गया था लेकिन अभी तक पैसे वापस नहीं आए।,billing,medium
+TLG-0174,hindi,latin,True,Registered mobile number badalna hai,Mujhe account me linked purane mobile number ki jagah naya number add karna hai. Please jaldi help karein.,account,low
+TLG-0483,english,latin,False,My account was hacked,An unknown person has gained access to my account. I tried again but the issue is still happening.,security_incident,urgent
+TLG-0116,hindi,latin,True,Extra charge,Mere bill me bina bataye extra charge add kiya gaya hai.,billing,high
+TLG-0511,english,latin,False,Refund missing,My refund was promised but the money has not been returned. This problem is preventing me from working.,billing,medium
+TLG-0062,hindi,devanagari,False,ऐप बार बार बंद हो रहा है,ऐप खोलते ही क्रैश हो जाता है और सेवा उपलब्ध नहीं रहती। कृपया जल्द से जल्द मदद करें।,technical,high
+TLG-0232,bangla,bengali,False,ওয়েবসাইটের গতি সমস্যা,ওয়েবসাইটের পেজ খুলতে কয়েক মিনিট লাগছে এবং dashboard requests timeout হচ্ছে। দয়া করে আমার সমস্যাটি পরীক্ষা করুন।,technical,high
+TLG-0265,bangla,bengali,False,তথ্য জানতে চাই,আপনাদের পরিষেবা এবং সুবিধা সম্পর্কে জানতে চাই। যত তাড়াতাড়ি সম্ভব সাহায্য করুন।,other,low
+TLG-0529,english,latin,False,Close my account,I want to permanently close my account and need information about the account closure process. Please let me know what I should do next.,account,low
+TLG-0438,english,latin,False,Suspected data theft,I suspect someone has stolen my personal data. Please investigate this issue.,security_incident,urgent
+TLG-0528,english,latin,False,Ransomware attack,My computer files have been locked by ransomware. Please let me know what I should do next.,security_incident,urgent
+TLG-0344,bangla,latin,True,Password reset korte chai,Ami password bhule gechi ebong account credentials reset korar process jante chai. Ami ei problem er solution chai.,account,low
+TLG-0501,english,latin,False,Incorrect invoice,My account received an incorrect invoice this month. Please investigate. This problem is preventing me from working.,billing,low
+TLG-0571,english,latin,False,Refund missing,My refund was promised but the money has not been returned. I need a solution to this problem.,billing,medium
+TLG-0366,bangla,latin,True,Payment kete geche,Bank theke taka keteche kintu bill ekhono due dekhacche. Please taratari help korun.,billing,medium
+TLG-0103,hindi,latin,True,Mera account hack ho gaya,Kisi unknown person ne mere account me access le liya hai.,security_incident,urgent
+TLG-0354,bangla,latin,True,Registered mobile number change,Amar account e linked purono mobile number er bodole notun number add korte chai. Ami ei problem er solution chai.,account,low
+TLG-0542,english,latin,False,Application keeps crashing,The application crashes every time I launch it and the service becomes unavailable. Please investigate this issue.,technical,high
+TLG-0494,english,latin,False,Change registered phone number,I need to replace the old phone number registered in my account with a new number. I tried again but the issue is still happening.,account,low
+TLG-0435,english,latin,False,Service suggestion,I would like to suggest an improvement to your service. Please investigate this issue.,other,low
+TLG-0109,hindi,latin,True,Account band karna hai,Main apna account permanently close karna chahta hoon aur iska process janna chahta hoon.,account,low
+TLG-0485,english,latin,False,Need product information,I would like to know more about your services and features. I tried again but the issue is still happening.,other,low
+TLG-0311,bangla,latin,True,Refund paini,Refund dewar kotha chilo kintu ekhono taka ferot paini.,billing,medium
+TLG-0478,english,latin,False,Suspected data theft,I suspect someone has stolen my personal data. Could you help me as soon as possible?,security_incident,urgent
+TLG-0136,hindi,latin,True,Extra charge,Mere bill me bina bataye extra charge add kiya gaya hai. Kripya meri problem check karein.,billing,high
+TLG-0085,hindi,devanagari,False,जानकारी चाहिए,मुझे आपकी सेवा और उसकी सुविधाओं के बारे में जानकारी चाहिए। मैंने दोबारा कोशिश की लेकिन समस्या बनी हुई है।,other,low
+TLG-0598,english,latin,False,Suspected data theft,I suspect someone has stolen my personal data. Could you help me as soon as possible?,security_incident,urgent
+TLG-0244,bangla,bengali,False,পাসওয়ার্ড রিসেট করতে চাই,আমি পাসওয়ার্ড ভুলে গেছি এবং অ্যাকাউন্টের credentials reset করার পদ্ধতি জানতে চাই। আমি এই সমস্যার সমাধান চাই।,account,low
+TLG-0338,bangla,latin,True,Data churi,Mone hocche keu amar personal data churi koreche. Doya kore amar problem ta check korun.,security_incident,urgent
+TLG-0066,hindi,devanagari,False,Payment कट गया,मेरे बैंक से पैसे कट गए लेकिन बिल अभी भी unpaid दिख रहा है। कृपया जल्द से जल्द मदद करें।,billing,medium
+TLG-0065,hindi,devanagari,False,जानकारी चाहिए,मुझे आपकी सेवा और उसकी सुविधाओं के बारे में जानकारी चाहिए। कृपया जल्द से जल्द मदद करें।,other,low
+TLG-0393,bangla,latin,True,Unknown login,Amar account e unknown location theke login hoyeche. Abar try korechi kintu problem ekhono ache.,security_incident,urgent
+TLG-0273,bangla,bengali,False,অজানা লগইন,আমার অ্যাকাউন্টে অজানা স্থান থেকে লগইন হয়েছে। যত তাড়াতাড়ি সম্ভব সাহায্য করুন।,security_incident,urgent
+TLG-0545,english,latin,False,Need product information,I would like to know more about your services and features. Please investigate this issue.,other,low
+TLG-0036,hindi,devanagari,False,Extra charge,मेरे बिल में बिना जानकारी के अतिरिक्त शुल्क जोड़ा गया है। कृपया मेरी समस्या की जांच करें।,billing,high
+TLG-0249,bangla,bengali,False,অ্যাকাউন্ট বন্ধ করতে চাই,আমি স্থায়ীভাবে আমার অ্যাকাউন্ট বন্ধ করতে চাই এবং এর পদ্ধতি জানতে চাই। আমি এই সমস্যার সমাধান চাই।,account,low
+TLG-0375,bangla,latin,True,Suggestion,Apnader service improve korar jonno ekta suggestion dite chai. Please taratari help korun.,other,low
+TLG-0044,hindi,devanagari,False,पासवर्ड रीसेट करना है,मैं अपना पासवर्ड भूल गया हूं और अकाउंट credentials reset करने का तरीका जानना चाहता हूं। मुझे इस समस्या का समाधान चाहिए।,account,low
+TLG-0041,hindi,devanagari,False,गलत बिल बना है,मेरे खाते में इस महीने गलत राशि का बिल आया है। कृपया जांचें। मुझे इस समस्या का समाधान चाहिए।,billing,low
+TLG-0291,bangla,bengali,False,রিফান্ড পাইনি,রিফান্ড দেওয়ার কথা ছিল কিন্তু এখনও টাকা ফেরত পাইনি। আবার চেষ্টা করেছি কিন্তু সমস্যা এখনও রয়েছে।,billing,medium
+TLG-0124,hindi,latin,True,Password reset karna hai,Main password bhool gaya hoon aur account credentials reset karne ka tarika janna chahta hoon. Kripya meri problem check karein.,account,low
+TLG-0030,hindi,devanagari,False,शिकायत,मेरी पिछली शिकायत का अभी तक कोई जवाब नहीं मिला है। कृपया मेरी समस्या की जांच करें।,other,medium
+TLG-0123,hindi,latin,True,Mera account hack ho gaya,Kisi unknown person ne mere account me access le liya hai. Kripya meri problem check karein.,security_incident,urgent
+TLG-0158,hindi,latin,True,Data chori,Mujhe lagta hai kisi ne mera personal data chura liya hai. Mujhe is issue ka solution chahiye.,security_incident,urgent
+TLG-0414,english,latin,False,Change registered phone number,I need to replace the old phone number registered in my account with a new number.,account,low
+TLG-0500,english,latin,False,Support contact details,Please tell me how to contact the support team. I tried again but the issue is still happening.,other,low
+TLG-0462,english,latin,False,Application keeps crashing,The application crashes every time I launch it and the service becomes unavailable. Could you help me as soon as possible?,technical,high
+TLG-0010,hindi,devanagari,False,शिकायत,मेरी पिछली शिकायत का अभी तक कोई जवाब नहीं मिला है।,other,medium
+TLG-0534,english,latin,False,Change registered phone number,I need to replace the old phone number registered in my account with a new number. Please let me know what I should do next.,account,low
+TLG-0166,hindi,latin,True,Payment kat gaya,Bank se paise kat gaye lekin bill abhi bhi unpaid dikh raha hai. Please jaldi help karein.,billing,medium
+TLG-0307,bangla,latin,True,Login server error,Thik password dewar poreo authentication server error dekhacche.,technical,medium
+TLG-0001,hindi,devanagari,False,गलत बिल बना है,मेरे खाते में इस महीने गलत राशि का बिल आया है। कृपया जांचें।,billing,low
+TLG-0513,english,latin,False,Unknown login detected,I noticed a login to my account from an unknown location. This problem is preventing me from working.,security_incident,urgent
+TLG-0399,bangla,latin,True,Profile information change,Amar account profile e saved name ebong contact information change korte chai. Abar try korechi kintu problem ekhono ache.,account,low
+TLG-0530,english,latin,False,Unresolved complaint,I have not received a response to my previous complaint. Please let me know what I should do next.,other,medium
+TLG-0083,hindi,devanagari,False,मेरा अकाउंट हैक हो गया,किसी अनजान व्यक्ति ने मेरे अकाउंट में प्रवेश किया है। मैंने दोबारा कोशिश की लेकिन समस्या बनी हुई है।,security_incident,urgent
+TLG-0451,english,latin,False,Refund missing,My refund was promised but the money has not been returned. I need a solution to this problem.,billing,medium
+TLG-0192,hindi,latin,True,Website performance issue,Website ke pages khulne me kai minute lagte hain aur dashboard requests timeout ho rahi hain. Maine dobara try kiya lekin problem abhi bhi hai.,technical,high
+TLG-0490,english,latin,False,Unresolved complaint,I have not received a response to my previous complaint. I tried again but the issue is still happening.,other,medium
+TLG-0102,hindi,latin,True,App baar baar crash ho raha hai,App open karte hi crash ho jata hai aur service available nahi rehti.,technical,high
+TLG-0312,bangla,latin,True,Website performance problem,Website er page khulte koyek minute lagche ebong dashboard requests timeout hocche.,technical,high
+TLG-0455,english,latin,False,Service suggestion,I would like to suggest an improvement to your service. I need a solution to this problem.,other,low
+TLG-0328,bangla,latin,True,Ransomware attack,Amar computer er file ransomware diye lock hoye geche. Doya kore amar problem ta check korun.,security_incident,urgent
+TLG-0431,english,latin,False,Refund missing,My refund was promised but the money has not been returned. Please investigate this issue.,billing,medium
+TLG-0153,hindi,latin,True,Unknown login,Mere account me unknown location se login hua hai. Mujhe is issue ka solution chahiye.,security_incident,urgent
+TLG-0321,bangla,latin,True,Bhool bill esheche,Ei mashe amar account e bhool bill esheche. Doya kore check korun. Doya kore amar problem ta check korun.,billing,low
+TLG-0446,english,latin,False,Payment deducted,The bank deducted my payment but the invoice still shows unpaid. I need a solution to this problem.,billing,medium
+TLG-0055,hindi,devanagari,False,सुझाव,आपकी सेवा को बेहतर बनाने के लिए एक सुझाव देना चाहता हूं। मुझे इस समस्या का समाधान चाहिए।,other,low
+TLG-0260,bangla,bengali,False,যোগাযোগের তথ্য,সাপোর্ট টিমের সঙ্গে যোগাযোগ করার উপায় বলুন। আমি এই সমস্যার সমাধান চাই।,other,low
+TLG-0092,hindi,devanagari,False,वेबसाइट की गति की समस्या,वेबसाइट के पेज खुलने में कई मिनट लगते हैं और dashboard requests timeout हो रही हैं। मैंने दोबारा कोशिश की लेकिन समस्या बनी हुई है।,technical,high
+TLG-0391,bangla,latin,True,Refund paini,Refund dewar kotha chilo kintu ekhono taka ferot paini. Abar try korechi kintu problem ekhono ache.,billing,medium
+TLG-0257,bangla,bengali,False,ফাইল আপলোড ব্যর্থ,ডকুমেন্ট আপলোড করলে server error আসছে এবং ফাইল server পর্যন্ত পৌঁছাচ্ছে না। আমি এই সমস্যার সমাধান চাই।,technical,medium
+TLG-0507,english,latin,False,Login service error,The authentication service returns a server error even when I enter the correct credentials. This problem is preventing me from working.,technical,medium
+TLG-0369,bangla,latin,True,Account bondho korte chai,Ami permanently amar account close korte chai ebong er process jante chai. Please taratari help korun.,account,low
+TLG-0449,english,latin,False,Close my account,I want to permanently close my account and need information about the account closure process. I need a solution to this problem.,account,low
+TLG-0472,english,latin,False,Website performance issue,The website takes several minutes to load pages and dashboard requests frequently time out. Could you help me as soon as possible?,technical,high
+TLG-0002,hindi,devanagari,False,ऐप बार बार बंद हो रहा है,ऐप खोलते ही क्रैश हो जाता है और सेवा उपलब्ध नहीं रहती।,technical,high
+TLG-0233,bangla,bengali,False,অজানা লগইন,আমার অ্যাকাউন্টে অজানা স্থান থেকে লগইন হয়েছে। দয়া করে আমার সমস্যাটি পরীক্ষা করুন।,security_incident,urgent
+TLG-0556,english,latin,False,Unexpected charge,An additional charge appeared on my invoice without explanation. Please investigate this issue.,billing,high
+TLG-0223,bangla,bengali,False,আমার অ্যাকাউন্ট হ্যাক হয়েছে,একজন অজানা ব্যক্তি আমার অ্যাকাউন্টে প্রবেশ করেছে। দয়া করে আমার সমস্যাটি পরীক্ষা করুন।,security_incident,urgent
+TLG-0151,hindi,latin,True,Refund nahi mila,Refund ka promise kiya tha lekin paise abhi tak wapas nahi aaye. Mujhe is issue ka solution chahiye.,billing,medium
+TLG-0527,english,latin,False,Login service error,The authentication service returns a server error even when I enter the correct credentials. Please let me know what I should do next.,technical,medium
+TLG-0175,hindi,latin,True,Suggestion,Aapki service better banane ke liye ek suggestion dena chahta hoon. Please jaldi help karein.,other,low
+TLG-0329,bangla,latin,True,Account bondho korte chai,Ami permanently amar account close korte chai ebong er process jante chai. Doya kore amar problem ta check korun.,account,low
+TLG-0394,bangla,latin,True,Registered mobile number change,Amar account e linked purono mobile number er bodole notun number add korte chai. Abar try korechi kintu problem ekhono ache.,account,low
+TLG-0137,hindi,latin,True,File upload fail ho raha hai,Document upload karne par server error aata hai aur file server tak nahi pahunchti. Kripya meri problem check karein.,technical,medium
+TLG-0385,bangla,latin,True,Information chai,Apnader service ebong features somporke jante chai. Abar try korechi kintu problem ekhono ache.,other,low
+TLG-0522,english,latin,False,Application keeps crashing,The application crashes every time I launch it and the service becomes unavailable. Please let me know what I should do next.,technical,high
+TLG-0454,english,latin,False,Change registered phone number,I need to replace the old phone number registered in my account with a new number. I need a solution to this problem.,account,low
+TLG-0350,bangla,latin,True,Complaint,Amar ager complaint er ekhono kono reply paini. Ami ei problem er solution chai.,other,medium
+TLG-0059,hindi,devanagari,False,प्रोफाइल की जानकारी बदलनी है,मुझे अपने अकाउंट प्रोफाइल में दर्ज नाम और संपर्क जानकारी बदलनी है। मुझे इस समस्या का समाधान चाहिए।,account,low
+TLG-0370,bangla,latin,True,Complaint,Amar ager complaint er ekhono kono reply paini. Please taratari help korun.,other,medium
+TLG-0486,english,latin,False,Payment deducted,The bank deducted my payment but the invoice still shows unpaid. I tried again but the issue is still happening.,billing,medium
+TLG-0006,hindi,devanagari,False,Payment कट गया,मेरे बैंक से पैसे कट गए लेकिन बिल अभी भी unpaid दिख रहा है।,billing,medium
+TLG-0492,english,latin,False,Website performance issue,The website takes several minutes to load pages and dashboard requests frequently time out. I tried again but the issue is still happening.,technical,high
+TLG-0284,bangla,bengali,False,পাসওয়ার্ড রিসেট করতে চাই,আমি পাসওয়ার্ড ভুলে গেছি এবং অ্যাকাউন্টের credentials reset করার পদ্ধতি জানতে চাই। আবার চেষ্টা করেছি কিন্তু সমস্যা এখনও রয়েছে।,account,low
+TLG-0129,hindi,latin,True,Account band karna hai,Main apna account permanently close karna chahta hoon aur iska process janna chahta hoon. Kripya meri problem check karein.,account,low
+TLG-0562,english,latin,False,Application keeps crashing,The application crashes every time I launch it and the service becomes unavailable. I need a solution to this problem.,technical,high
+TLG-0240,bangla,bengali,False,যোগাযোগের তথ্য,সাপোর্ট টিমের সঙ্গে যোগাযোগ করার উপায় বলুন। দয়া করে আমার সমস্যাটি পরীক্ষা করুন।,other,low
+TLG-0484,english,latin,False,Forgot password,I forgot my password and need instructions to reset my account credentials. I tried again but the issue is still happening.,account,low
+TLG-0196,hindi,latin,True,Extra charge,Mere bill me bina bataye extra charge add kiya gaya hai. Maine dobara try kiya lekin problem abhi bhi hai.,billing,high
+TLG-0198,hindi,latin,True,Data chori,Mujhe lagta hai kisi ne mera personal data chura liya hai. Maine dobara try kiya lekin problem abhi bhi hai.,security_incident,urgent
+TLG-0525,english,latin,False,Need product information,I would like to know more about your services and features. Please let me know what I should do next.,other,low
+TLG-0306,bangla,latin,True,Payment kete geche,Bank theke taka keteche kintu bill ekhono due dekhacche.,billing,medium
+TLG-0520,english,latin,False,Support contact details,Please tell me how to contact the support team. This problem is preventing me from working.,other,low
+TLG-0573,english,latin,False,Unknown login detected,I noticed a login to my account from an unknown location. I need a solution to this problem.,security_incident,urgent
+TLG-0516,english,latin,False,Unexpected charge,An additional charge appeared on my invoice without explanation. This problem is preventing me from working.,billing,high
+TLG-0548,english,latin,False,Ransomware attack,My computer files have been locked by ransomware. Please investigate this issue.,security_incident,urgent
+TLG-0322,bangla,latin,True,App bar bar bondho hoye jacche,App khultei crash korche ebong service use kora jacche na. Doya kore amar problem ta check korun.,technical,high
+TLG-0079,hindi,devanagari,False,प्रोफाइल की जानकारी बदलनी है,मुझे अपने अकाउंट प्रोफाइल में दर्ज नाम और संपर्क जानकारी बदलनी है। कृपया जल्द से जल्द मदद करें।,account,low
+TLG-0057,hindi,devanagari,False,फाइल अपलोड विफल,डॉक्यूमेंट अपलोड करने पर server error आता है और फाइल server तक नहीं पहुंचती। मुझे इस समस्या का समाधान चाहिए।,technical,medium
+TLG-0441,english,latin,False,Incorrect invoice,My account received an incorrect invoice this month. Please investigate. I need a solution to this problem.,billing,low
+TLG-0025,hindi,devanagari,False,जानकारी चाहिए,मुझे आपकी सेवा और उसकी सुविधाओं के बारे में जानकारी चाहिए। कृपया मेरी समस्या की जांच करें।,other,low
+TLG-0387,bangla,latin,True,Login server error,Thik password dewar poreo authentication server error dekhacche. Abar try korechi kintu problem ekhono ache.,technical,medium
+TLG-0551,english,latin,False,Refund missing,My refund was promised but the money has not been returned. Please investigate this issue.,billing,medium
+TLG-0253,bangla,bengali,False,অজানা লগইন,আমার অ্যাকাউন্টে অজানা স্থান থেকে লগইন হয়েছে। আমি এই সমস্যার সমাধান চাই।,security_incident,urgent
+TLG-0261,bangla,bengali,False,ভুল বিল এসেছে,এই মাসে আমার অ্যাকাউন্টে ভুল বিল এসেছে। দয়া করে পরীক্ষা করুন। যত তাড়াতাড়ি সম্ভব সাহায্য করুন।,billing,low
+TLG-0071,hindi,devanagari,False,रिफंड नहीं मिला,रिफंड का वादा किया गया था लेकिन अभी तक पैसे वापस नहीं आए। कृपया जल्द से जल्द मदद करें।,billing,medium
+TLG-0113,hindi,latin,True,Unknown login,Mere account me unknown location se login hua hai.,security_incident,urgent
+TLG-0186,hindi,latin,True,Payment kat gaya,Bank se paise kat gaye lekin bill abhi bhi unpaid dikh raha hai. Maine dobara try kiya lekin problem abhi bhi hai.,billing,medium
+TLG-0205,bangla,bengali,False,তথ্য জানতে চাই,আপনাদের পরিষেবা এবং সুবিধা সম্পর্কে জানতে চাই।,other,low
+TLG-0299,bangla,bengali,False,প্রোফাইলের তথ্য পরিবর্তন,আমার অ্যাকাউন্ট প্রোফাইলে সংরক্ষিত নাম এবং যোগাযোগের তথ্য পরিবর্তন করতে চাই। আবার চেষ্টা করেছি কিন্তু সমস্যা এখনও রয়েছে।,account,low
+TLG-0578,english,latin,False,Suspected data theft,I suspect someone has stolen my personal data. I need a solution to this problem.,security_incident,urgent
+TLG-0220,bangla,bengali,False,যোগাযোগের তথ্য,সাপোর্ট টিমের সঙ্গে যোগাযোগ করার উপায় বলুন।,other,low
+TLG-0300,bangla,bengali,False,যোগাযোগের তথ্য,সাপোর্ট টিমের সঙ্গে যোগাযোগ করার উপায় বলুন। আবার চেষ্টা করেছি কিন্তু সমস্যা এখনও রয়েছে।,other,low
+TLG-0383,bangla,latin,True,Amar account hack hoyeche,Ekjon unknown person amar account e access niyeche. Abar try korechi kintu problem ekhono ache.,security_incident,urgent
+TLG-0135,hindi,latin,True,Suggestion,Aapki service better banane ke liye ek suggestion dena chahta hoon. Kripya meri problem check karein.,other,low
+TLG-0276,bangla,bengali,False,অতিরিক্ত চার্জ,আমার বিলে না জানিয়ে অতিরিক্ত চার্জ যোগ করা হয়েছে। যত তাড়াতাড়ি সম্ভব সাহায্য করুন।,billing,high
+TLG-0288,bangla,bengali,False,র‍্যানসমওয়্যার আক্রমণ,আমার কম্পিউটারের ফাইল র‍্যানসমওয়্যারে লক হয়ে গেছে। আবার চেষ্টা করেছি কিন্তু সমস্যা এখনও রয়েছে।,security_incident,urgent
+TLG-0382,bangla,latin,True,App bar bar bondho hoye jacche,App khultei crash korche ebong service use kora jacche na. Abar try korechi kintu problem ekhono ache.,technical,high
+TLG-0127,hindi,latin,True,Login server error,Sahi password dalne ke baad bhi authentication server error de raha hai. Kripya meri problem check karein.,technical,medium
+TLG-0595,english,latin,False,Service suggestion,I would like to suggest an improvement to your service. Could you help me as soon as possible?,other,low
+TLG-0272,bangla,bengali,False,ওয়েবসাইটের গতি সমস্যা,ওয়েবসাইটের পেজ খুলতে কয়েক মিনিট লাগছে এবং dashboard requests timeout হচ্ছে। যত তাড়াতাড়ি সম্ভব সাহায্য করুন।,technical,high
+TLG-0147,hindi,latin,True,Login server error,Sahi password dalne ke baad bhi authentication server error de raha hai. Mujhe is issue ka solution chahiye.,technical,medium
+TLG-0470,english,latin,False,Unresolved complaint,I have not received a response to my previous complaint. Could you help me as soon as possible?,other,medium
+TLG-0406,english,latin,False,Payment deducted,The bank deducted my payment but the invoice still shows unpaid.,billing,medium
+TLG-0512,english,latin,False,Website performance issue,The website takes several minutes to load pages and dashboard requests frequently time out. This problem is preventing me from working.,technical,high
+TLG-0218,bangla,bengali,False,তথ্য চুরি,আমার ব্যক্তিগত তথ্য কেউ চুরি করেছে বলে সন্দেহ হচ্ছে।,security_incident,urgent
+TLG-0323,bangla,latin,True,Amar account hack hoyeche,Ekjon unknown person amar account e access niyeche. Doya kore amar problem ta check korun.,security_incident,urgent
+TLG-0217,bangla,bengali,False,ফাইল আপলোড ব্যর্থ,ডকুমেন্ট আপলোড করলে server error আসছে এবং ফাইল server পর্যন্ত পৌঁছাচ্ছে না।,technical,medium
+TLG-0068,hindi,devanagari,False,Ransomware attack,मेरे कंप्यूटर की फाइलें ransomware से लॉक हो गई हैं। कृपया जल्द से जल्द मदद करें।,security_incident,urgent
+TLG-0275,bangla,bengali,False,পরামর্শ,আপনাদের পরিষেবা উন্নত করার জন্য একটি পরামর্শ দিতে চাই। যত তাড়াতাড়ি সম্ভব সাহায্য করুন।,other,low
+TLG-0411,english,latin,False,Refund missing,My refund was promised but the money has not been returned.,billing,medium
+TLG-0324,bangla,latin,True,Password reset korte chai,Ami password bhule gechi ebong account credentials reset korar process jante chai. Doya kore amar problem ta check korun.,account,low
+TLG-0590,english,latin,False,Unresolved complaint,I have not received a response to my previous complaint. Could you help me as soon as possible?,other,medium
+TLG-0235,bangla,bengali,False,পরামর্শ,আপনাদের পরিষেবা উন্নত করার জন্য একটি পরামর্শ দিতে চাই। দয়া করে আমার সমস্যাটি পরীক্ষা করুন।,other,low
+TLG-0058,hindi,devanagari,False,डेटा चोरी,मुझे शक है कि किसी ने मेरा निजी डेटा चुरा लिया है। मुझे इस समस्या का समाधान चाहिए।,security_incident,urgent
+TLG-0333,bangla,latin,True,Unknown login,Amar account e unknown location theke login hoyeche. Doya kore amar problem ta check korun.,security_incident,urgent
+TLG-0225,bangla,bengali,False,তথ্য জানতে চাই,আপনাদের পরিষেবা এবং সুবিধা সম্পর্কে জানতে চাই। দয়া করে আমার সমস্যাটি পরীক্ষা করুন।,other,low
+TLG-0277,bangla,bengali,False,ফাইল আপলোড ব্যর্থ,ডকুমেন্ট আপলোড করলে server error আসছে এবং ফাইল server পর্যন্ত পৌঁছাচ্ছে না। যত তাড়াতাড়ি সম্ভব সাহায্য করুন।,technical,medium
+TLG-0389,bangla,latin,True,Account bondho korte chai,Ami permanently amar account close korte chai ebong er process jante chai. Abar try korechi kintu problem ekhono ache.,account,low
+TLG-0474,english,latin,False,Change registered phone number,I need to replace the old phone number registered in my account with a new number. Could you help me as soon as possible?,account,low
+TLG-0168,hindi,latin,True,Ransomware attack,Mere computer ki files ransomware se lock ho gayi hain. Please jaldi help karein.,security_incident,urgent
+TLG-0597,english,latin,False,File upload failure,The document upload service returns an error and uploaded files never reach the server. Could you help me as soon as possible?,technical,medium
+TLG-0176,hindi,latin,True,Extra charge,Mere bill me bina bataye extra charge add kiya gaya hai. Please jaldi help karein.,billing,high
+TLG-0074,hindi,devanagari,False,रजिस्टर्ड मोबाइल नंबर बदलना है,मुझे अपने अकाउंट में दर्ज पुराने मोबाइल नंबर की जगह नया नंबर जोड़ना है। कृपया जल्द से जल्द मदद करें।,account,low
+TLG-0274,bangla,bengali,False,নিবন্ধিত মোবাইল নম্বর পরিবর্তন,আমার অ্যাকাউন্টে যুক্ত পুরোনো মোবাইল নম্বরের পরিবর্তে নতুন নম্বর যোগ করতে চাই। যত তাড়াতাড়ি সম্ভব সাহায্য করুন।,account,low
+TLG-0215,bangla,bengali,False,পরামর্শ,আপনাদের পরিষেবা উন্নত করার জন্য একটি পরামর্শ দিতে চাই।,other,low
+TLG-0364,bangla,latin,True,Password reset korte chai,Ami password bhule gechi ebong account credentials reset korar process jante chai. Please taratari help korun.,account,low
+TLG-0380,bangla,latin,True,Contact details,Support team er sathe contact korar upay bolun. Please taratari help korun.,other,low
+TLG-0167,hindi,latin,True,Login server error,Sahi password dalne ke baad bhi authentication server error de raha hai. Please jaldi help karein.,technical,medium
+TLG-0374,bangla,latin,True,Registered mobile number change,Amar account e linked purono mobile number er bodole notun number add korte chai. Please taratari help korun.,account,low
+TLG-0465,english,latin,False,Need product information,I would like to know more about your services and features. Could you help me as soon as possible?,other,low
+TLG-0572,english,latin,False,Website performance issue,The website takes several minutes to load pages and dashboard requests frequently time out. I need a solution to this problem.,technical,high
+TLG-0566,english,latin,False,Payment deducted,The bank deducted my payment but the invoice still shows unpaid. I need a solution to this problem.,billing,medium
+TLG-0104,hindi,latin,True,Password reset karna hai,Main password bhool gaya hoon aur account credentials reset karne ka tarika janna chahta hoon.,account,low
+TLG-0586,english,latin,False,Payment deducted,The bank deducted my payment but the invoice still shows unpaid. Could you help me as soon as possible?,billing,medium
+TLG-0082,hindi,devanagari,False,ऐप बार बार बंद हो रहा है,ऐप खोलते ही क्रैश हो जाता है और सेवा उपलब्ध नहीं रहती। मैंने दोबारा कोशिश की लेकिन समस्या बनी हुई है।,technical,high
+TLG-0297,bangla,bengali,False,ফাইল আপলোড ব্যর্থ,ডকুমেন্ট আপলোড করলে server error আসছে এবং ফাইল server পর্যন্ত পৌঁছাচ্ছে না। আবার চেষ্টা করেছি কিন্তু সমস্যা এখনও রয়েছে।,technical,medium
+TLG-0234,bangla,bengali,False,নিবন্ধিত মোবাইল নম্বর পরিবর্তন,আমার অ্যাকাউন্টে যুক্ত পুরোনো মোবাইল নম্বরের পরিবর্তে নতুন নম্বর যোগ করতে চাই। দয়া করে আমার সমস্যাটি পরীক্ষা করুন।,account,low
+TLG-0047,hindi,devanagari,False,लॉगिन सर्वर में त्रुटि,सही पासवर्ड डालने पर भी authentication server error दे रहा है। मुझे इस समस्या का समाधान चाहिए।,technical,medium
+TLG-0072,hindi,devanagari,False,वेबसाइट की गति की समस्या,वेबसाइट के पेज खुलने में कई मिनट लगते हैं और dashboard requests timeout हो रही हैं। कृपया जल्द से जल्द मदद करें।,technical,high
+TLG-0197,hindi,latin,True,File upload fail ho raha hai,Document upload karne par server error aata hai aur file server tak nahi pahunchti. Maine dobara try kiya lekin problem abhi bhi hai.,technical,medium
+TLG-0371,bangla,latin,True,Refund paini,Refund dewar kotha chilo kintu ekhono taka ferot paini. Please taratari help korun.,billing,medium
+TLG-0301,bangla,latin,True,Bhool bill esheche,Ei mashe amar account e bhool bill esheche. Doya kore check korun.,billing,low
+TLG-0081,hindi,devanagari,False,गलत बिल बना है,मेरे खाते में इस महीने गलत राशि का बिल आया है। कृपया जांचें। मैंने दोबारा कोशिश की लेकिन समस्या बनी हुई है।,billing,low
+TLG-0388,bangla,latin,True,Ransomware attack,Amar computer er file ransomware diye lock hoye geche. Abar try korechi kintu problem ekhono ache.,security_incident,urgent
+TLG-0128,hindi,latin,True,Ransomware attack,Mere computer ki files ransomware se lock ho gayi hain. Kripya meri problem check karein.,security_incident,urgent
+TLG-0550,english,latin,False,Unresolved complaint,I have not received a response to my previous complaint. Please investigate this issue.,other,medium
+TLG-0471,english,latin,False,Refund missing,My refund was promised but the money has not been returned. Could you help me as soon as possible?,billing,medium
+TLG-0045,hindi,devanagari,False,जानकारी चाहिए,मुझे आपकी सेवा और उसकी सुविधाओं के बारे में जानकारी चाहिए। मुझे इस समस्या का समाधान चाहिए।,other,low
+TLG-0271,bangla,bengali,False,রিফান্ড পাইনি,রিফান্ড দেওয়ার কথা ছিল কিন্তু এখনও টাকা ফেরত পাইনি। যত তাড়াতাড়ি সম্ভব সাহায্য করুন।,billing,medium
+TLG-0353,bangla,latin,True,Unknown login,Amar account e unknown location theke login hoyeche. Ami ei problem er solution chai.,security_incident,urgent
+TLG-0368,bangla,latin,True,Ransomware attack,Amar computer er file ransomware diye lock hoye geche. Please taratari help korun.,security_incident,urgent
+TLG-0100,hindi,devanagari,False,संपर्क जानकारी,मुझे सहायता टीम से संपर्क करने का तरीका बताएं। मैंने दोबारा कोशिश की लेकिन समस्या बनी हुई है।,other,low
+TLG-0390,bangla,latin,True,Complaint,Amar ager complaint er ekhono kono reply paini. Abar try korechi kintu problem ekhono ache.,other,medium
+TLG-0095,hindi,devanagari,False,सुझाव,आपकी सेवा को बेहतर बनाने के लिए एक सुझाव देना चाहता हूं। मैंने दोबारा कोशिश की लेकिन समस्या बनी हुई है।,other,low
+TLG-0594,english,latin,False,Change registered phone number,I need to replace the old phone number registered in my account with a new number. Could you help me as soon as possible?,account,low
+TLG-0345,bangla,latin,True,Information chai,Apnader service ebong features somporke jante chai. Ami ei problem er solution chai.,other,low
+TLG-0221,bangla,bengali,False,ভুল বিল এসেছে,এই মাসে আমার অ্যাকাউন্টে ভুল বিল এসেছে। দয়া করে পরীক্ষা করুন। দয়া করে আমার সমস্যাটি পরীক্ষা করুন।,billing,low
+TLG-0160,hindi,latin,True,Contact details,Mujhe support team se contact karne ka tarika bataiye. Mujhe is issue ka solution chahiye.,other,low
+TLG-0577,english,latin,False,File upload failure,The document upload service returns an error and uploaded files never reach the server. I need a solution to this problem.,technical,medium
+TLG-0349,bangla,latin,True,Account bondho korte chai,Ami permanently amar account close korte chai ebong er process jante chai. Ami ei problem er solution chai.,account,low
+TLG-0591,english,latin,False,Refund missing,My refund was promised but the money has not been returned. Could you help me as soon as possible?,billing,medium
+TLG-0164,hindi,latin,True,Password reset karna hai,Main password bhool gaya hoon aur account credentials reset karne ka tarika janna chahta hoon. Please jaldi help karein.,account,low
+TLG-0007,hindi,devanagari,False,लॉगिन सर्वर में त्रुटि,सही पासवर्ड डालने पर भी authentication server error दे रहा है।,technical,medium
+TLG-0285,bangla,bengali,False,তথ্য জানতে চাই,আপনাদের পরিষেবা এবং সুবিধা সম্পর্কে জানতে চাই। আবার চেষ্টা করেছি কিন্তু সমস্যা এখনও রয়েছে।,other,low
+TLG-0460,english,latin,False,Support contact details,Please tell me how to contact the support team. I need a solution to this problem.,other,low
+TLG-0226,bangla,bengali,False,পেমেন্ট কাটা হয়েছে,ব্যাংক থেকে টাকা কাটা হয়েছে কিন্তু বিল এখনও বকেয়া দেখাচ্ছে। দয়া করে আমার সমস্যাটি পরীক্ষা করুন।,billing,medium
+TLG-0430,english,latin,False,Unresolved complaint,I have not received a response to my previous complaint. Please investigate this issue.,other,medium
+TLG-0593,english,latin,False,Unknown login detected,I noticed a login to my account from an unknown location. Could you help me as soon as possible?,security_incident,urgent
+TLG-0204,bangla,bengali,False,পাসওয়ার্ড রিসেট করতে চাই,আমি পাসওয়ার্ড ভুলে গেছি এবং অ্যাকাউন্টের credentials reset করার পদ্ধতি জানতে চাই।,account,low
+TLG-0575,english,latin,False,Service suggestion,I would like to suggest an improvement to your service. I need a solution to this problem.,other,low
+TLG-0028,hindi,devanagari,False,Ransomware attack,मेरे कंप्यूटर की फाइलें ransomware से लॉक हो गई हैं। कृपया मेरी समस्या की जांच करें।,security_incident,urgent
+TLG-0518,english,latin,False,Suspected data theft,I suspect someone has stolen my personal data. This problem is preventing me from working.,security_incident,urgent
+TLG-0239,bangla,bengali,False,প্রোফাইলের তথ্য পরিবর্তন,আমার অ্যাকাউন্ট প্রোফাইলে সংরক্ষিত নাম এবং যোগাযোগের তথ্য পরিবর্তন করতে চাই। দয়া করে আমার সমস্যাটি পরীক্ষা করুন।,account,low
+TLG-0224,bangla,bengali,False,পাসওয়ার্ড রিসেট করতে চাই,আমি পাসওয়ার্ড ভুলে গেছি এবং অ্যাকাউন্টের credentials reset করার পদ্ধতি জানতে চাই। দয়া করে আমার সমস্যাটি পরীক্ষা করুন।,account,low
+TLG-0096,hindi,devanagari,False,Extra charge,मेरे बिल में बिना जानकारी के अतिरिक्त शुल्क जोड़ा गया है। मैंने दोबारा कोशिश की लेकिन समस्या बनी हुई है।,billing,high
+TLG-0031,hindi,devanagari,False,रिफंड नहीं मिला,रिफंड का वादा किया गया था लेकिन अभी तक पैसे वापस नहीं आए। कृपया मेरी समस्या की जांच करें।,billing,medium
+TLG-0033,hindi,devanagari,False,अनजान लॉगिन,मेरे खाते में अनजान जगह से लॉगिन हुआ है। कृपया मेरी समस्या की जांच करें।,security_incident,urgent
+TLG-0433,english,latin,False,Unknown login detected,I noticed a login to my account from an unknown location. Please investigate this issue.,security_incident,urgent
+TLG-0090,hindi,devanagari,False,शिकायत,मेरी पिछली शिकायत का अभी तक कोई जवाब नहीं मिला है। मैंने दोबारा कोशिश की लेकिन समस्या बनी हुई है।,other,medium
+TLG-0559,english,latin,False,Update personal profile,I need to change my personal name and contact details stored in my account profile. Please investigate this issue.,account,low
+TLG-0105,hindi,latin,True,Jankari chahiye,Mujhe aapki service aur features ke baare me jankari chahiye.,other,low
+TLG-0143,hindi,latin,True,Mera account hack ho gaya,Kisi unknown person ne mere account me access le liya hai. Mujhe is issue ka solution chahiye.,security_incident,urgent
+TLG-0229,bangla,bengali,False,অ্যাকাউন্ট বন্ধ করতে চাই,আমি স্থায়ীভাবে আমার অ্যাকাউন্ট বন্ধ করতে চাই এবং এর পদ্ধতি জানতে চাই। দয়া করে আমার সমস্যাটি পরীক্ষা করুন।,account,low
+TLG-0251,bangla,bengali,False,রিফান্ড পাইনি,রিফান্ড দেওয়ার কথা ছিল কিন্তু এখনও টাকা ফেরত পাইনি। আমি এই সমস্যার সমাধান চাই।,billing,medium
+TLG-0282,bangla,bengali,False,অ্যাপ বারবার বন্ধ হয়ে যাচ্ছে,অ্যাপ খুললেই ক্র্যাশ করছে এবং পরিষেবা ব্যবহার করা যাচ্ছে না। আবার চেষ্টা করেছি কিন্তু সমস্যা এখনও রয়েছে।,technical,high
+TLG-0026,hindi,devanagari,False,Payment कट गया,मेरे बैंक से पैसे कट गए लेकिन बिल अभी भी unpaid दिख रहा है। कृपया मेरी समस्या की जांच करें।,billing,medium
+TLG-0115,hindi,latin,True,Suggestion,Aapki service better banane ke liye ek suggestion dena chahta hoon.,other,low

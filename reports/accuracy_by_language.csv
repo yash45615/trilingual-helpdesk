@@ -1,0 +1,4 @@
+language,language_detection_accuracy,native_script_accuracy,native_samples,latin_script_accuracy,latin_samples,category_accuracy,category_samples,urgency_accuracy,urgency_samples
+hindi,1.0,1.0,100,1.0,100,0.765,200,0.81,200
+bangla,1.0,1.0,100,1.0,100,0.75,200,0.855,200
+english,0.9,,0,0.9,200,0.99,200,0.875,200
